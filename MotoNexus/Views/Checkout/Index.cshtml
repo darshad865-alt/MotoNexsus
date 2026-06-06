@@ -1,0 +1,410 @@
+﻿@model MotoNexus.Models.Order
+@using MotoNexus.Models
+
+@{
+    ViewData["Title"] = "MotoNexus Checkout";
+    var cartItems = ViewBag.CartItems as List<CartItem> ?? new List<CartItem>();
+    decimal total = ViewBag.Total != null ? (decimal)ViewBag.Total : 0m;
+}
+
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+    :root {
+        --moto-orange: #f36100;
+        --moto-orange-glow: rgba(243, 97, 0, 0.2);
+        --moto-bg: #080808;
+        --moto-card-bg: #121212;
+        --moto-input-bg: #1a1a1a;
+        --moto-border: #222;
+        --text-muted: #777;
+    }
+
+    body {
+        background-color: var(--moto-bg);
+        color: #efefef;
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        letter-spacing: -0.01em;
+    }
+
+    .checkout-title-bar {
+        padding: 3rem 0 2rem;
+    }
+
+    .checkout-title {
+        font-weight: 800;
+        font-size: 1.8rem;
+        letter-spacing: -1px;
+        color: #fff;
+        margin: 0;
+    }
+
+        .checkout-title span {
+            color: var(--moto-orange);
+        }
+
+    .moto-card {
+        background-color: var(--moto-card-bg);
+        border: 1px solid var(--moto-border);
+        border-radius: 16px;
+        padding: 32px;
+        margin-bottom: 24px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    }
+
+    .moto-card-header {
+        font-weight: 700;
+        font-size: 1.1rem;
+        color: #fff;
+        margin-bottom: 2rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .moto-form-label {
+        color: #bbb;
+        font-weight: 600;
+        font-size: 0.85rem;
+        margin-bottom: 8px;
+        display: block;
+    }
+
+    .moto-input-group {
+        position: relative;
+        margin-bottom: 1.5rem;
+    }
+
+    .moto-input {
+        background-color: var(--moto-input-bg);
+        border: 1px solid var(--moto-border);
+        color: #fff;
+        border-radius: 12px;
+        padding: 14px 16px 14px 48px;
+        width: 100%;
+        transition: all 0.2s ease;
+        font-size: 0.95rem;
+    }
+
+    .moto-input-icon {
+        position: absolute;
+        left: 18px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: var(--moto-orange);
+        font-size: 1rem;
+        opacity: 0.8;
+    }
+
+    .moto-input:focus {
+        border-color: var(--moto-orange);
+        background: #1e1e1e;
+        box-shadow: 0 0 0 4px var(--moto-orange-glow);
+        outline: none;
+    }
+
+    .option-row {
+        display: flex;
+        align-items: center;
+        padding: 18px;
+        background-color: var(--moto-input-bg);
+        border: 1px solid var(--moto-border);
+        border-radius: 12px;
+        margin-bottom: 12px;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+        .option-row.selected {
+            border-color: var(--moto-orange);
+            background-color: rgba(243, 97, 0, 0.05);
+        }
+
+    .moto-radio-custom {
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        border: 2px solid #444;
+        margin-right: 15px;
+        position: relative;
+    }
+
+    .option-row.selected .moto-radio-custom {
+        border-color: var(--moto-orange);
+    }
+
+        .option-row.selected .moto-radio-custom::after {
+            content: '';
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background: var(--moto-orange);
+            border-radius: 50%;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+    .item-row {
+        display: flex;
+        gap: 16px;
+        padding: 16px 0;
+        border-bottom: 1px solid #222;
+    }
+
+    .item-img-container {
+        width: 50px;
+        height: 50px;
+        border-radius: 8px;
+        background: #000;
+        overflow: hidden;
+    }
+
+    .item-name {
+        font-size: 0.95rem;
+        font-weight: 600;
+        margin: 0;
+    }
+
+    .item-qty {
+        color: var(--text-muted);
+        font-size: 0.8rem;
+    }
+
+    .item-price {
+        color: var(--moto-orange);
+        font-weight: 700;
+        font-size: 0.9rem;
+    }
+
+    .pricing-table {
+        border-top: 1px solid #222;
+        margin-top: 20px;
+        padding-top: 20px;
+    }
+
+    .pricing-row {
+        display: flex;
+        justify-content: space-between;
+        font-size: 0.9rem;
+        color: #888;
+        margin-bottom: 10px;
+    }
+
+    .total-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 15px;
+        padding-top: 20px;
+        border-top: 1px dashed #333;
+    }
+
+    .total-label {
+        font-size: 1rem;
+        font-weight: 600;
+        color: #fff;
+    }
+
+    .total-amount {
+        font-size: 1.6rem;
+        font-weight: 800;
+        color: var(--moto-orange);
+    }
+
+    .moto-btn-order {
+        background: var(--moto-orange);
+        color: #fff;
+        border: none;
+        border-radius: 12px;
+        width: 100%;
+        padding: 18px;
+        font-weight: 700;
+        text-transform: uppercase;
+        margin-top: 20px;
+        transition: 0.3s;
+        cursor: pointer;
+    }
+
+        .moto-btn-order:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(243, 97, 0, 0.3);
+        }
+
+    .btn-moto-outline {
+        color: var(--moto-orange);
+        border: 1px solid var(--moto-orange);
+        background: transparent;
+        font-size: 0.75rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        padding: 4px 12px;
+        border-radius: 6px;
+        transition: 0.2s;
+    }
+
+        .btn-moto-outline:hover {
+            background: var(--moto-orange);
+            color: #fff;
+            box-shadow: 0 0 10px var(--moto-orange-glow);
+        }
+
+    .moto-muted {
+        color: #999999 !important;
+        font-size: 0.85rem;
+        font-weight: 500;
+    }
+</style>
+
+<div class="container">
+    <div class="checkout-title-bar">
+        <h1 class="checkout-title">Review <span>& Secure</span></h1>
+    </div>
+
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger border-0 text-white mb-4 rounded-3" style="background-color: #c92a2a;">
+            <i class="fas fa-exclamation-triangle me-2"></i> @TempData["Error"]
+        </div>
+    }
+
+    <form asp-action="PlaceOrder" asp-controller="Checkout" method="post">
+        @Html.AntiForgeryToken()
+
+        <!-- Fallbacks ensure model values submit clean if inputs remain hidden by profile state -->
+        <input type="hidden" asp-for="City" value="Rawalpindi" />
+        @if (ViewBag.HasStoredProfile)
+        {
+            <input type="hidden" id="fallback-name" asp-for="FullName" />
+            <input type="hidden" id="fallback-phone" asp-for="PhoneNumber" />
+            <input type="hidden" id="fallback-address" asp-for="Address" />
+        }
+
+        <div class="row">
+            <div class="col-lg-7">
+                <div class="moto-card">
+                    <div class="moto-card-header">
+                        <span>Logistics Hub</span>
+                        @if (ViewBag.HasStoredProfile)
+                        {
+                            <button type="button" class="btn-moto-outline" onclick="$('#addressFields').slideToggle()">Change Details</button>
+                        }
+                    </div>
+
+                    <div id="addressFields" style="@(ViewBag.HasStoredProfile ? "display:none;" : "")">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="moto-form-label">Full Name</label>
+                                <div class="moto-input-group">
+                                    <i class="fas fa-user moto-input-icon"></i>
+                                    <input asp-for="FullName" class="moto-input" placeholder="Enter full name" />
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="moto-form-label">Phone Number <span class="text-danger">*</span></label>
+                                <div class="moto-input-group">
+                                    <i class="fas fa-phone moto-input-icon"></i>
+                                    <input asp-for="PhoneNumber" class="moto-input" placeholder="+92..." />
+                                </div>
+                                <span asp-validation-for="PhoneNumber" class="text-danger small mt-1 d-block"></span>
+                            </div>
+
+                            <div class="col-12">
+                                <label class="moto-form-label">Street Address <span class="text-danger">*</span></label>
+                                <div class="moto-input-group">
+                                    <i class="fas fa-map-marker-alt moto-input-icon"></i>
+                                    <input asp-for="Address" class="moto-input" placeholder="House #, Street, Area..." />
+                                </div>
+                                <span asp-validation-for="Address" class="text-danger small mt-1 d-block"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    @if (ViewBag.HasStoredProfile)
+                    {
+                        <div class="mt-3 p-3 rounded-3" style="background: rgba(255,255,255,0.03); border: 1px dashed #333;">
+                            <div class="d-flex align-items-center mb-1">
+                                <i class="fas fa-user-check text-success me-2"></i>
+                                <span class="fw-bold">@Model.FullName</span>
+                            </div>
+                            <div class="text-white-50 small">
+                                <i class="fas fa-truck me-2"></i> @Model.Address
+                            </div>
+                            <div class="text-white-50 small">
+                                <i class="fas fa-phone me-2"></i> @Model.PhoneNumber
+                            </div>
+                        </div>
+                    }
+                </div>
+
+                <div class="moto-card">
+                    <div class="moto-card-header">Delivery Method</div>
+                    <div class="option-row selected">
+                        <div class="moto-radio-custom"></div>
+                        <div class="flex-grow-1">
+                            <div class="fw-bold">Standard Shipping</div>
+                            <div class="moto-muted">3-7 Business Days</div>
+                        </div>
+                        <div class="text-success small fw-bold">FREE</div>
+                    </div>
+                </div>
+
+                <div class="moto-card">
+                    <div class="moto-card-header">Payment</div>
+                    <div class="option-row selected">
+                        <div class="moto-radio-custom"></div>
+                        <div class="flex-grow-1">
+                            <div class="fw-bold">Cash on Delivery</div>
+                            <div class="moto-muted">Pay at your doorstep</div>
+                        </div>
+                        <i class="fas fa-shield-alt text-success"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-5">
+                <div class="moto-card sticky-top" style="top: 20px;">
+                    <h5 class="fw-bold mb-4">Inventory Summary</h5>
+
+                    @foreach (var item in cartItems)
+                    {
+                        <div class="item-row">
+                            <div class="item-img-container">
+                                <!-- 🔴 UI Safety Fallback: Fall back to direct property chains to safely clear binder cycles -->
+                                <img src="@(item.ImageUrl ?? (item.Part != null ? item.Part.ImageUrl : "/images/placeholder.jpg"))" class="w-100 h-100 object-fit-cover" />
+                            </div>
+                            <div class="flex-grow-1">
+                                <p class="item-name">@(item.ProductName ?? (item.Part != null ? item.Part.Name : "Component"))</p>
+                                <span class="item-qty">Qty: @item.Quantity</span>
+                            </div>
+                            <div class="item-price">Rs. @item.Price.ToString("N0")</div>
+                        </div>
+                    }
+
+                    <div class="pricing-table">
+                        <div class="pricing-row">
+                            <span>Subtotal</span>
+                            <span>Rs. @total.ToString("N0")</span>
+                        </div>
+                        <div class="pricing-row">
+                            <span>Shipping</span>
+                            <span class="text-success">Free</span>
+                        </div>
+                        <div class="pricing-row">
+                            <span>MN Service Fee</span>
+                            <span>Rs. 95</span>
+                        </div>
+                        <div class="total-row">
+                            <span class="total-label">Grand Total</span>
+                            <span class="total-amount">Rs. @((total + 95).ToString("N0"))</span>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="moto-btn-order">
+                        Complete Build & Ship
+                    </button>
+                </div>
+            </div>
+        </div>
+    </form>
+</div>

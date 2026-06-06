@@ -1,0 +1,271 @@
+﻿@using Microsoft.AspNetCore.Identity
+@using MotoNexus.Models
+@inject SignInManager<ApplicationUser> SignInManager
+@inject UserManager<ApplicationUser> UserManager
+
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MotoNexus - Enterprise Motorcycle Ecosystem</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+           
+</head>
+<body>
+
+    <header id="main-header">
+        <div class="container">
+            <div class="nav-pill-container" id="nav-pill">
+                <a asp-controller="Home" asp-action="Index" class="h4 fw-bold m-0 text-decoration-none" style="color:var(--primary)">MotoNexus</a>
+
+                <div class="desktop-nav d-none d-md-flex align-items-center">
+                    <a asp-controller="Home" asp-action="Index" class="nav-link @(ViewContext.RouteData.Values["Controller"]?.ToString() == "Home" ? "active" : "")">Home</a>
+                    <a asp-controller="Shop" asp-action="Index" class="nav-link @(ViewContext.RouteData.Values["Controller"]?.ToString() == "Shop" ? "active" : "")">Shop</a>
+                    <a asp-controller="Forum" asp-action="Forum" class="nav-link @(ViewContext.RouteData.Values["Action"]?.ToString() == "Forum" ? "active" : "")">Forum</a>
+
+                    @if (SignInManager.IsSignedIn(User))
+                        {
+                            @if (User.IsInRole("Admin"))
+                            {
+                                <a asp-controller="Admin" asp-action="Dashboard" class="nav-link text-warning">
+                                    <i class="bi bi-speedometer2 me-1"></i>Admin Panel
+                                </a>
+                            }
+
+                            @if (User.IsInRole("Shopkeeper"))
+                            {
+                                <a asp-controller="Shopkeeper" asp-action="Dashboard" class="nav-link text-info">
+                                    <i class="bi bi-shop me-1"></i>Shop Dashboard
+                                </a>
+                            }
+                        }
+                </div>
+
+                <div class="d-flex align-items-center position-relative">
+                    <div class="search-wrapper">
+                        <!-- Dynamic View Component for Categories -->
+                        @await Component.InvokeAsync("SearchCategory")
+
+                        <div class="nav-divider" style="height:15px; margin:0 5px;"></div>
+                        <input type="text" id="globalSearchInput" placeholder="Search..." autocomplete="off">
+                        <i class="bi bi-search text-secondary small"></i>
+
+                        <div id="searchResultsDropdown"></div>
+                    </div>
+
+                    <div class="nav-divider"></div>
+                    <a asp-controller="Cart" asp-action="Index" class="nav-action-btn position-relative" style="color:var(--primary)">
+                        <i class="bi bi-cart3"></i>
+                        <span id="cart-badge" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" style="display:none; font-size:0.6rem;">0</span>
+                    </a>
+                    @if (SignInManager.IsSignedIn(User))
+                    {
+                        <div class="dropdown ms-2">
+                            <a href="#" class="nav-action-btn dropdown-toggle" data-bs-toggle="dropdown" style="color:var(--primary)">
+                                <i class="bi bi-person-check-fill"></i>
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end shadow">
+                                <li><a class="dropdown-item" asp-controller="Account" asp-action="Profile">My Profile</a></li>
+                                <li>
+                                    <form asp-controller="Account" asp-action="Logout" method="post" class="m-0">
+                                        <button type="submit" class="dropdown-item text-danger">Logout</button>
+                                    </form>
+                                </li>
+                            </ul>
+                        </div>
+                    }
+                    else
+                    {
+                        <a asp-controller="Account" asp-action="Login" class="nav-action-btn ms-2" style="color:var(--primary)">
+                            <i class="bi bi-person-circle"></i>
+                        </a>
+                    }
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container py-4">
+        @RenderBody()
+    </div>
+
+    <div id="moto-chat-wrapper">
+        <div id="chat-container-placeholder"></div>
+
+        <button id="main-chat-btn" onclick="toggleChatInterface()" style="position: fixed; bottom: 20px; right: 20px; width: 55px; height: 55px; border-radius: 50%; background: #FF5722 !important; color: white !important; border: none; box-shadow: 0 4px 15px rgba(255,87,34,0.4); z-index: 9999; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: transform 0.2s; padding: 0;">
+            <div style="position: relative; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;">
+
+                <span style="font-size: 1.4rem; color: #ffffff !important; font-family: system-ui, sans-serif; line-height: 1;">🏍</span>
+
+                <span id="chat-unread-badge" style="display: none !important; position: absolute; top: 2px; right: 2px; width: 12px; height: 12px; background-color: #dc3545 !important; border: 2px solid #FF5722 !important; border-radius: 50%; z-index: 10000;"></span>
+            </div>
+        </button>
+    </div>
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h3 class="fw-bold mb-3" style="color:var(--primary)">MotoNexus</h3>
+                    <p class="small text-secondary">Designed for who you are—and who you're becoming. Performance engineering for the modern Pakistani rider.</p>
+                    <div class="mt-4">
+                        <a href="https://wa.me/+9231XXXXXXX" class="mb-1 text-decoration-none text-white">
+                            <i class="bi bi-whatsapp text-success me-2"></i> +9231XXXXXXX
+                        </a>                        <p><i class="bi bi-envelope me-2"></i> info@motonexus.pk</p>
+                    </div>
+                    <div class="fs-4 mt-3">
+                        <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-md-2 mb-4">
+                    <h6 class="fw-bold mb-4 text-white">Useful Links</h6>
+                    <a asp-controller="Home" asp-action="About" class="footer-link">About us</a>
+                    <a asp-controller="Shop" asp-action="Index" class="footer-link">Shop</a>
+                </div>
+
+                <div class="col-md-2 mb-4">
+                    <h6 class="fw-bold mb-4 text-white">Customer Services</h6>
+                    <a asp-controller="Cart" asp-action="Index" class="footer-link">Cart</a>
+                    <a asp-controller="Home" asp-action="Terms" class="footer-link">Terms & Condition</a>
+                </div>
+
+                <div class="col-lg-4 mb-4">
+                    <h6 class="fw-bold mb-3 text-white">Subscribe newsletter</h6>
+                    <p class="small text-secondary">Enter your email to receive our latest update and offer!</p>
+                    <input type="email" class="form-control newsletter-input mb-2" placeholder="Email Address..">
+                    <button class="btn btn-primary btn-subscribe">Subscribe Now</button>
+                </div>
+            </div>
+            <div class="pt-4 mt-5 border-top border-secondary text-center small text-secondary">
+                Copyright © 2026 MotoNexus. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        $(window).scroll(function () {
+        if ($(this).scrollTop() > 20) {
+        $('#main-header').addClass('nav-scrolled');
+        } else {
+        $('#main-header').removeClass('nav-scrolled');
+        }
+        });
+
+        $(document).ready(function () {
+        let timeout = null;
+        const $input = $('#globalSearchInput');
+        const $dropdown = $('#searchResultsDropdown');
+
+        $input.on('keyup', function () {
+        clearTimeout(timeout);
+        const term = $(this).val();
+        const category = $('#searchCategory').val();
+
+        if (term.length < 1) {
+        $dropdown.hide().html('');
+        return;
+        }
+
+        timeout = setTimeout(function () {
+        $.get('/Search/GetSuggestions', { term: term, category: category }, function (data) {
+        let html = '';
+
+        if (data.products && data.products.length > 0) {
+        html += '<div class="search-section-header">Products</div>';
+        data.products.forEach(p => {
+        html += `
+        <a href="${p.url}" class="search-result-item">
+        <img src="${p.image}" alt="">
+        <div>
+        <div class="fw-bold small">${p.title}</div>
+        <div class="text-secondary small" style="font-size:0.7rem">${p.brand}</div>
+        </div>
+        </a>`;
+        });
+        }
+
+        if (data.posts && data.posts.length > 0) {
+        html += '<div class="search-section-header">Forum Posts</div>';
+        data.posts.forEach(post => {
+        html += `
+        <a href="${post.url}" class="search-result-item">
+        <div class="d-flex align-items-center justify-content-center bg-dark rounded" style="width:40px; height:40px;">
+        <i class="bi bi-chat-left-text text-primary"></i>
+        </div>
+        <div class="fw-bold small">${post.title}</div>
+        </a>`;
+        });
+        }
+
+        if (html === '') {
+        html = '<div class="p-3 text-secondary small text-center">No results found</div>';
+        }
+
+        $dropdown.html(html).show();
+        });
+        }, 300);
+        });
+
+        $(document).on('click', function (e) {
+        if (!$(e.target).closest('.search-wrapper').length) {
+        $dropdown.hide();
+        }
+        });
+        });
+        function addToCart(productId, size = null, quantity = 1) {
+        $.post('/Cart/AddToCart', { productId: productId, size: size, quantity: quantity }, function (response) {
+        if (response.success) {
+        $('#cart-badge').text(response.itemCount).show();
+        alert("Added to MotoNexus cart!");
+        } else {
+        alert("Please log in to add items to your cart.");
+        window.location.href = "/Identity/Account/Login";
+        }
+        }).fail(function () {
+        alert("An error occurred. Please ensure you are logged in.");
+        });
+        }
+
+        function removeFromCart(cartItemId) {
+        if (confirm("Remove this item from your MotoNexus cart?")) {
+        $.post('/Cart/RemoveFromCart', { cartItemId: cartItemId }, function (response) {
+        if (response.success) {
+        location.reload(); 
+        } else {
+        alert("Could not remove item. Please try again.");
+        }
+        });
+        }
+        }
+
+       function toggleChatInterface() {
+        let container = $('#chat-container');
+
+        // Step 1: If it doesn't exist in DOM yet, pull it ONCE via AJAX
+        if (container.length === 0) {
+        $.get('/Chat/GetChatInterface', function (html) {
+        $('#chat-container-placeholder').html(html);
+        $('#chat-container').css('display', 'flex'); // Force proper layout mapping on load
+        });
+        } else {
+        // Step 2: If it already exists, just toggle CSS states without breaking initialization variable stacks
+        if (container.css('display') === 'none') {
+        container.css('display', 'flex');
+        // Refresh message window state dynamically if a user was being tracked
+        if (typeof loadMessages === "function") { loadMessages(); }
+        } else {
+        container.css('display', 'none');
+        }
+        }
+        }
+    </script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

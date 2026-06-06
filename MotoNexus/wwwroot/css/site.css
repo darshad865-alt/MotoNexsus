@@ -1,0 +1,385 @@
+:root {
+    --bg: #0f0f0f;
+    --surface: #1e1e1e;
+    --on-surf: #e1e1e1;
+    --primary: #ff4d00;
+    --border: #333333;
+    --input-bg: #2d2d30;
+    --footer-bg: #121212;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--on-surf);
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 15px 0;
+    transition: all 0.4s ease;
+    /* Removed background and blur from the outer header entirely */
+    background: transparent;
+}
+
+.nav-pill-container {
+    /* Increased Acrylic Effect */
+    background: rgba(30, 30, 30, 0.6) !important; /* Higher transparency */
+    backdrop-filter: blur(20px) saturate(180%); /* Stronger blur and color boost */
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.1); /* Subtle white border for glass edge */
+    border-radius: 50px;
+    padding: 8px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Scrolled State: Glow and Border */
+.nav-scrolled .nav-pill-container {
+    border-color: var(--primary) !important;
+    background: rgba(20, 20, 20, 0.7) !important; /* Slightly darker when scrolling */
+    box-shadow: 0 0 20px rgba(255, 77, 0, 0.3), /* Outer Glow */
+    inset 0 0 10px rgba(255, 77, 0, 0.1); /* Inner subtle glow */
+    transform: translateY(5px);
+}
+
+.desktop-nav .nav-link {
+    color: var(--on-surf);
+    font-weight: 600;
+    font-size: 14px;
+    padding: 8px 15px !important;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+    .desktop-nav .nav-link:hover, .nav-link.active {
+        color: var(--primary) !important;
+    }
+
+.nav-action-btn {
+    color: var(--on-surf);
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+    .nav-action-btn:hover {
+        border-color: var(--primary);
+        color: var(--primary);
+    }
+
+/* --- Search Bar Styling --- */
+.search-wrapper {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 25px;
+    padding: 2px 15px;
+    display: flex;
+    align-items: center;
+    transition: 0.3s;
+    margin-right: 10px;
+}
+
+    .search-wrapper:focus-within {
+        border-color: var(--primary);
+        box-shadow: 0 0 15px rgba(255, 77, 0, 0.2);
+    }
+
+#globalSearchInput {
+    background: transparent;
+    border: none;
+    color: white;
+    padding: 5px 10px;
+    outline: none;
+    width: 150px;
+    font-size: 0.9rem;
+}
+
+#searchCategory {
+    background: transparent;
+    border: none;
+    color: var(--primary);
+    font-size: 0.8rem;
+    font-weight: bold;
+    cursor: pointer;
+    outline: none;
+    width: auto;
+}
+
+    #searchCategory option {
+        background: var(--surface);
+        color: white;
+    }
+
+#searchResultsDropdown {
+    position: absolute;
+    top: 110%;
+    left: 0;
+    right: 0;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    z-index: 1100;
+    display: none;
+    max-height: 400px;
+    overflow-y: auto;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.search-section-header {
+    padding: 10px 15px 5px;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    color: var(--primary);
+    letter-spacing: 1px;
+    font-weight: bold;
+    border-bottom: 1px solid var(--border);
+}
+
+.search-result-item {
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+    text-decoration: none;
+    color: white;
+    transition: 0.2s;
+    gap: 12px;
+}
+
+    .search-result-item:hover {
+        background: #252526;
+        color: var(--primary);
+    }
+
+    .search-result-item img {
+        width: 40px;
+        height: 40px;
+        object-fit: cover;
+        border-radius: 6px;
+        background: #000;
+    }
+
+.nav-divider {
+    width: 1px;
+    height: 20px;
+    background: var(--border);
+    margin: 0 10px;
+}
+
+footer {
+    background: var(--footer-bg);
+    color: #ffffff;
+    padding: 60px 0 20px 0;
+    margin-top: 80px;
+    border-top: 1px solid var(--border);
+}
+
+.footer-link {
+    color: #bbbbbb;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 12px;
+    transition: 0.2s;
+}
+
+    .footer-link:hover {
+        color: var(--primary);
+    }
+
+.newsletter-input {
+    background: #2a2a2a !important;
+    border: 1px solid var(--border) !important;
+    color: white !important;
+    padding: 12px;
+}
+
+footer .btn-subscribe.btn-primary {
+    background-color: var(--primary) !important;
+    border-color: var(--primary) !important;
+    color: #ffffff !important;
+    width: 100%;
+    padding: 12px;
+    font-weight: bold;
+    margin-top: 10px;
+    text-transform: uppercase;
+}
+
+.dropdown-menu-dark {
+    background-color: var(--surface);
+    border-color: var(--border);
+}
+
+.h4 {
+    text-shadow: 0 0 10px rgba(255, 77, 0, 0.5);
+}
+
+:root {
+    --primary: #ff4d00; /* MotoNexus Orange */
+    --primary-hover: #e64500;
+}
+/* Targets all labels to match the MotoNexus brand */
+label, .form-label {
+    color: var(--primary) !important; /* Uses your orange variable */
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+    display: block;
+}
+input[type="text"]::placeholder,
+input[type="search"]::placeholder,
+input[type="email"]::placeholder,
+textarea::placeholder,
+.form-control::placeholder {
+    color: #b0b0b0 !important; /* Brighter light grey */
+    opacity: 1 !important; /* Prevents browsers from dimming it */
+}
+
+/* Firefox specific override */
+input[type="text"]::-moz-placeholder,
+textarea::-moz-placeholder,
+.form-control::-moz-placeholder {
+    color: #b0b0b0 !important;
+    opacity: 1 !important;
+}
+
+/* Chrome/Safari/Edge specific override */
+input[type="text"]::-webkit-input-placeholder,
+textarea::-webkit-input-placeholder,
+.form-control::-webkit-input-placeholder {
+    color: #b0b0b0 !important;
+    opacity: 1 !important;
+}
+.btn-primary {
+    background-color: var(--primary) !important;
+    border-color: var(--primary) !important;
+}
+
+    .btn-primary:hover {
+        background-color: var(--primary-hover) !important;
+        border-color: var(--primary-hover) !important;
+    }
+
+.text-primary {
+    color: var(--primary) !important;
+}
+
+.btn-outline-primary {
+    color: var(--primary) !important;
+    border-color: var(--primary) !important;
+}
+
+.btn-check:checked + .btn-outline-primary {
+    background-color: var(--primary) !important;
+    border-color: var(--primary) !important;
+}
+.text-primary,
+.category-label,
+h6.text-primary {
+    color: #ff4d00 !important; /* MotoNexus Orange */
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Force ALL primary text to orange, no matter what */
+.text-primary,
+div.card-body small.text-primary,
+.card-body .text-primary,
+.list-group-item.text-primary {
+    color: #ff4d00 !important;
+}
+
+/* Specifically target the small tag in your product cards */
+.product-card-glow .card-body small {
+    color: #ff4d00 !important;
+}
+
+/* Fix sidebar links if they turn blue when active */
+.hover-orange:hover, .hover-orange:active {
+    color: #ff4d00 !important;
+}
+
+/* --- MotoNexus Product Card Styling --- */
+
+/* 1. Rounded Borders for the Card and Image */
+.product-card-glow {
+    border-radius: 15px !important; /* Smooth rounded corners */
+    background-color: #1a1a1a; /* Dark background matching your theme */
+    transition: all 0.3s ease-in-out; /* Smooth transition for the glow */
+    border: 1px solid #333 !important; /* Subtle default border */
+}
+
+    /* Force images to follow the card's rounded top corners */
+    .product-card-glow .card-img-top {
+        border-top-left-radius: 15px !important;
+        border-top-right-radius: 15px !important;
+    }
+
+    /* 2. Orange Glow Hover Effect */
+    .product-card-glow:hover {
+        transform: translateY(-5px); /* Subtle lift effect */
+        border-color: #ff4d00 !important; /* Border turns orange */
+        /* Layered shadow to create a 'neon' glow effect */
+        box-shadow: 0 8px 15px rgba(255, 77, 0, 0.2), 0 0 20px rgba(255, 77, 0, 0.2);
+        cursor: pointer;
+    }
+
+/* Ensure 'VIEW DETAILS' button remains orange as seen in image_0c36d8.jpg */
+.btn-primary {
+    background-color: #ff4d00 !important;
+    border-color: #ff4d00 !important;
+    border-radius: 8px !important;
+}
+
+/* Final fix for the blue category text in image_0c36d8.jpg */
+.text-primary,
+small.text-primary {
+    color: #ff4d00 !important;
+}
+
+#moto-chat-wrapper {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 9999;
+}
+
+#main-chat-btn {
+    background-color: #FF5722;
+    border: none;
+    width: 60px;
+    height: 60px;
+    border-radius: 15px; /* Matches your screenshot */
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    transition: transform 0.2s;
+}
+
+    #main-chat-btn:hover {
+        transform: scale(1.1);
+    }
+
+#chat-container-placeholder {
+    position: absolute;
+    bottom: 75px;
+    right: 0;
+}

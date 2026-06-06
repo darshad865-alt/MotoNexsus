@@ -1,0 +1,15 @@
+﻿@model List<string>
+
+<select id="searchCategory">
+    <option value="All">All</option>
+    @if (Model != null && Model.Any())
+    {
+        <optgroup label="Parts">
+            @foreach (var category in Model)
+            {
+                <option value="@category">@category</option>
+            }
+        </optgroup>
+    }
+    <option value="Forum">Forum</option>
+</select>

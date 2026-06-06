@@ -1,0 +1,285 @@
+﻿@model IEnumerable<MotoNexus.Models.ApplicationUser>
+@using Microsoft.AspNetCore.Identity
+@inject UserManager<ApplicationUser> UserManager
+@{
+    ViewData["Title"] = "Admin Dashboard";
+    var currentAdminId = UserManager.GetUserId(User);
+}
+
+<style>
+    :root {
+        --primary: #ff4d00;
+        --surface: #1e1e1e;
+        --border: #333333;
+    }
+
+    .admin-container {
+        display: flex;
+        gap: 20px;
+        min-height: 85vh;
+        margin-top: 20px;
+        align-items: stretch;
+    }
+
+    .admin-sidebar {
+        background: rgba(30, 30, 30, 0.6);
+        backdrop-filter: blur(15px);
+        -webkit-backdrop-filter: blur(15px);
+        border: 1px solid var(--border);
+        border-radius: 15px;
+        width: 280px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .sidebar-menu {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .menu-item {
+        display: flex;
+        align-items: center;
+        padding: 15px 25px;
+        color: #e1e1e1;
+        text-decoration: none !important;
+        transition: 0.2s;
+        border-left: 3px solid transparent;
+    }
+
+        .menu-item i {
+            font-size: 1.2rem;
+            min-width: 35px;
+            color: var(--primary);
+        }
+
+        .menu-item:hover, .menu-item.active {
+            background: rgba(255, 77, 0, 0.1);
+            color: var(--primary) !important;
+            border-left-color: var(--primary);
+        }
+
+    .admin-content {
+        flex: 1;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 15px;
+        padding: 40px;
+    }
+
+    .filter-box {
+        background: rgba(255, 255, 255, 0.02);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 20px;
+        margin-bottom: 30px;
+    }
+
+    .user-table {
+        width: 100%;
+        border-collapse: separate;
+        border-spacing: 0 8px;
+    }
+
+        .user-table thead th {
+            color: var(--primary);
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            letter-spacing: 1px;
+            padding: 10px 15px;
+        }
+
+    .user-row {
+        background: rgba(255, 255, 255, 0.02);
+        transition: 0.2s;
+    }
+
+        .user-row td {
+            padding: 15px;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+
+            .user-row td:first-child {
+                border-left: 1px solid var(--border);
+                border-radius: 10px 0 0 10px;
+            }
+
+            .user-row td:last-child {
+                border-right: 1px solid var(--border);
+                border-radius: 0 10px 10px 0;
+            }
+
+    .edit-input {
+        background: #111;
+        border: 1px solid var(--border);
+        color: white;
+        padding: 8px 12px;
+        border-radius: 6px;
+    }
+</style>
+
+<div class="admin-container">
+    <aside class="admin-sidebar">
+        <div class="p-4">
+            <h5 class="text-primary fw-bold mb-1"><i class="bi bi-shield-lock me-2"></i>ADMIN PANEL</h5>
+            <small class="text-secondary">MotoNexus System Control</small>
+        </div>
+
+        <nav class="sidebar-menu mt-2">
+            <a href="#" class="menu-item active">
+                <i class="bi bi-people-fill"></i><span>User Management</span>
+            </a>
+            <a asp-controller="Account" asp-action="Profile" class="menu-item">
+                <i class="bi bi-person-badge-fill"></i><span>My Profile</span>
+            </a>
+        </nav>
+    </aside>
+
+    <main class="admin-content">
+        <h2 class="fw-bold mb-4">Manage <span class="text-primary">MOTONEXUS</span> Users</h2>
+
+        <div class="filter-box">
+            <div class="row align-items-end g-3">
+                <div class="col-md-5">
+                    <label class="small fw-bold text-primary mb-1">SEARCH</label>
+                    <input type="text" id="userSearch" class="edit-input w-100" placeholder="Filter by name or email...">
+                </div>
+                <div class="col-md-4">
+                    <label class="small fw-bold text-primary mb-1">ROLE</label>
+                    <select id="roleFilter" class="edit-input w-100">
+                        <option value="all">All Roles</option>
+                        <option value="Admin">Admin</option>
+                        <option value="Shopkeeper">Shopkeeper</option>
+                        <option value="User">User</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <button id="sortBtn" class="btn btn-outline-primary w-100 py-2">
+                        <i class="bi bi-sort-alpha-down me-2"></i>Sort Name
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="table-responsive">
+            <table class="user-table">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Status</th>
+                        <th>Access Control</th>
+                    </tr>
+                </thead>
+                <tbody id="userTableBody">
+                    @foreach (var user in Model)
+                    {
+                        if (user.Id == currentAdminId) continue;
+                        var roles = await UserManager.GetRolesAsync(user);
+                        var primaryRole = roles.FirstOrDefault() ?? "User";
+
+                        <tr class="user-row" id="row-@user.Id" data-name="@user.FullName" data-email="@user.Email" data-role="@primaryRole">
+                            <td>
+                                <a asp-controller="Account" asp-action="UserProfile" asp-route-id="@user.Id" class="text-white text-decoration-none d-flex align-items-center gap-2">
+                                    <i class="bi bi-person-circle fs-5 text-primary"></i>
+                                    <span class="fw-bold">@user.FullName</span>
+                                </a>
+                            </td>
+                            <td class="text-secondary small">@user.Email</td>
+                            <td>
+                                <span class="badge @(primaryRole == "Admin" ? "bg-danger" : primaryRole == "Shopkeeper" ? "bg-warning text-dark" : "bg-secondary") rounded-pill px-3">
+                                    @primaryRole
+                                </span>
+                            </td>
+                            <td>
+                                <div class="d-flex align-items-center gap-2">
+                                    <form asp-action="ChangeRole" method="post" class="d-flex gap-2 m-0" onsubmit="return confirmRoleChange('@primaryRole', this)">
+                                        <input type="hidden" name="userId" value="@user.Id" />
+                                        <select name="newRole" class="edit-input py-1 select-role" style="font-size: 0.8rem;">
+                                            <option value="User" selected="@(primaryRole == "User")">User</option>
+                                            <option value="Shopkeeper" selected="@(primaryRole == "Shopkeeper")">Shopkeeper</option>
+                                            <option value="Admin" selected="@(primaryRole == "Admin")">Admin</option>
+                                        </select>
+                                        <button type="submit" class="btn btn-primary btn-sm px-3 rounded-pill">Update</button>
+                                    </form>
+
+                                    <button type="button" onclick="deleteUserAccount('@user.Id', '@user.FullName')" class="btn btn-sm btn-outline-danger border-0 rounded-circle" title="Purge Account">
+                                        <i class="bi bi-trash-fill"></i>
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </main>
+</div>
+
+@section Scripts {
+    <script>
+        $(document).ready(function () {
+            let sortAsc = true;
+
+            function runFilters() {
+                const search = $('#userSearch').val().toLowerCase();
+                const role = $('#roleFilter').val();
+
+                $('.user-row').each(function () {
+                    const name = $(this).data('name').toLowerCase();
+                    const email = $(this).data('email').toLowerCase();
+                    const userRole = $(this).data('role');
+
+                    const matchesSearch = name.includes(search) || email.includes(search);
+                    const matchesRole = (role === 'all' || userRole === role);
+
+                    $(this).toggle(matchesSearch && matchesRole);
+                });
+            }
+
+            $('#userSearch').on('keyup', runFilters);
+            $('#roleFilter').on('change', runFilters);
+
+            $('#sortBtn').on('click', function () {
+                const rows = $('.user-row').get();
+                rows.sort(function (a, b) {
+                    const nameA = $(a).data('name').toLowerCase();
+                    const nameB = $(b).data('name').toLowerCase();
+                    return sortAsc ? nameA.localeCompare(nameB) : nameB.localeCompare(nameA);
+                });
+
+                $.each(rows, function (index, row) {
+                    $('#userTableBody').append(row);
+                });
+
+                sortAsc = !sortAsc;
+                $(this).find('i').toggleClass('bi-sort-alpha-down bi-sort-alpha-up');
+            });
+        });
+
+        // Loophole safeguard dialog
+        function confirmRoleChange(currentRole, formElement) {
+            const selectedRole = $(formElement).find('.select-role').val();
+            if (currentRole === "Shopkeeper" && selectedRole !== "Shopkeeper") {
+                return confirm("Warning: Downgrading a Shopkeeper will permanently delete all of their inventory items from the store! Do you want to proceed?");
+            }
+            return true;
+        }
+
+        // AJAX Delete handling logic
+        function deleteUserAccount(userId, fullName) {
+            if (confirm(`Are you absolutely sure you want to completely delete ${fullName}? This will wipe their login credentials, shop inventory, and forum activity permanently.`)) {
+                $.post('/Admin/DeleteUser', { userId: userId }, function (res) {
+                    if (res.success) {
+                        alert(res.message);
+                        $(`#row-${userId}`).fadeOut(300, function () { $(this).remove(); });
+                    } else {
+                        alert("Error: " + res.message);
+                    }
+                });
+            }
+        }
+    </script>
+}

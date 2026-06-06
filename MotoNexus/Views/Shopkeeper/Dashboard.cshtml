@@ -1,0 +1,365 @@
+﻿@model MotoNexus.ViewModels.ShopkeeperDashboardViewModel
+@{
+    ViewData["Title"] = "Shopkeeper Dashboard";
+}
+
+<style>
+    :root {
+        --primary: #ff4d00;
+        --surface: #1e1e1e;
+        --border: #333333;
+    }
+
+    .shop-container {
+        display: flex;
+        gap: 20px;
+        min-height: 85vh;
+        margin-top: 20px;
+        align-items: stretch;
+    }
+
+    /* Sidebar Styling */
+    .shop-sidebar {
+        background: rgba(30, 30, 30, 0.6);
+        backdrop-filter: blur(15px);
+        -webkit-backdrop-filter: blur(15px);
+        border: 1px solid var(--border);
+        border-radius: 15px;
+        width: 280px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .sidebar-menu {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .menu-item {
+        display: flex;
+        align-items: center;
+        padding: 15px 25px;
+        color: #e1e1e1;
+        text-decoration: none !important;
+        transition: 0.2s;
+        border-left: 3px solid transparent;
+        cursor: pointer;
+    }
+
+        .menu-item i {
+            font-size: 1.2rem;
+            min-width: 35px;
+            color: var(--primary);
+        }
+
+        .menu-item:hover, .menu-item.active {
+            background: rgba(255, 77, 0, 0.1);
+            color: var(--primary) !important;
+            border-left-color: var(--primary);
+        }
+
+    /* Content Area */
+    .shop-content {
+        flex: 1;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 15px;
+        padding: 40px;
+        position: relative;
+    }
+
+    .tab-content {
+        display: none;
+    }
+
+        .tab-content.active {
+            display: block;
+            animation: fadeIn 0.3s ease;
+        }
+
+        /* ... other styles ... */
+        /* Use DOUBLE @@ to escape Razor syntax */
+        @@keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10deg);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+    }
+
+    /* Table Styling */
+    .moto-table {
+        width: 100%;
+        border-collapse: separate;
+        border-spacing: 0 8px;
+    }
+
+        .moto-table thead th {
+            color: var(--primary);
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            letter-spacing: 1px;
+            padding: 10px 15px;
+        }
+
+    .moto-row {
+        background: rgba(255, 255, 255, 0.02);
+        transition: 0.2s;
+    }
+
+        .moto-row td {
+            padding: 15px;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            color: #eee;
+        }
+
+            .moto-row td:first-child {
+                border-left: 1px solid var(--border);
+                border-radius: 10px 0 0 10px;
+            }
+
+            .moto-row td:last-child {
+                border-right: 1px solid var(--border);
+                border-radius: 0 10px 10px 0;
+            }
+
+    .img-thumb {
+        width: 45px;
+        height: 45px;
+        object-fit: cover;
+        border-radius: 8px;
+        border: 1px solid var(--border);
+    }
+
+    .status-badge {
+        padding: 5px 12px;
+        border-radius: 20px;
+        font-size: 0.75rem;
+        font-weight: bold;
+    }
+</style>
+
+<div class="shop-container">
+    <aside class="shop-sidebar">
+        <div class="p-4">
+            <h5 class="text-primary fw-bold mb-1"><i class="bi bi-speedometer2 me-2"></i>DEALER HUB</h5>
+            <small class="text-secondary">Manage your MotoNexus Store</small>
+        </div>
+
+        <nav class="sidebar-menu mt-2">
+            <a class="menu-item active" onclick="showTab('products', this)">
+                <i class="bi bi-box-seam"></i><span>Manage Products</span>
+            </a>
+            <a class="menu-item" onclick="showTab('archive', this)">
+                <i class="bi bi-trash"></i><span>Archived Products</span>
+            </a>
+            <hr class="border-secondary opacity-25">
+            <a class="menu-item" onclick="showTab('live-orders', this)">
+                <i class="bi bi-lightning-charge"></i><span>Orders Status</span>
+                @if (Model.PendingOrders.Any())
+                {
+                    <span class="badge bg-danger ms-auto rounded-pill">@Model.PendingOrders.Count</span>
+                }
+            </a>
+            <a class="menu-item" onclick="showTab('history', this)">
+                <i class="bi bi-clock-history"></i><span>Total Orders History</span>
+            </a>
+            <hr class="border-secondary opacity-25">
+            <a asp-controller="Parts" asp-action="Create" class="menu-item text-success">
+                <i class="bi bi-plus-circle text-success"></i><span>Add New Product</span>
+            </a>
+        </nav>
+    </aside>
+
+    <main class="shop-content">
+
+        <div id="products" class="tab-content active">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 class="fw-bold m-0">Store <span class="text-primary">Inventory</span></h2>
+                <span class="text-secondary small">Total Items: @Model.Products.Count()</span>
+            </div>
+
+            <div class="table-responsive">
+                <table class="moto-table">
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Category</th>
+                            <th>Stock</th>
+                            <th>Price</th>
+                            <th class="text-end">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model.Products)
+                        {
+                            <tr class="moto-row">
+                                <td>
+                                    <div class="d-flex align-items-center gap-3">
+                                        <img src="@(string.IsNullOrEmpty(item.ImageUrl) ? "/img/placeholder-part.jpg" : item.ImageUrl)" class="img-thumb">
+                                        <div>
+                                            <div class="fw-bold">@item.Name</div>
+                                            <div class="text-secondary small">#MN-@item.Id.ToString("D4")</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="text-secondary">@item.Category</span></td>
+                                <td>
+                                    @if (item.StockQuantity > 0)
+                                    {
+                                        <span class="text-success small"><i class="bi bi-check2"></i> @item.StockQuantity In Stock</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="text-danger small"><i class="bi bi-x-circle"></i> Out of Stock</span>
+                                    }
+                                </td>
+                                <td class="text-primary fw-bold">Rs. @item.Price.ToString("N0")</td>
+                                <td class="text-end">
+                                    <a asp-controller="Parts" asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-outline-primary rounded-pill px-3 me-1">Edit</a>
+                                    <form asp-controller="Parts" asp-action="Delete" asp-route-id="@item.Id" method="post" class="d-inline">
+                                        <button type="submit" class="btn btn-sm btn-outline-danger rounded-pill px-3" onclick="return confirm('Delete this item?')">Delete</button>
+                                    </form>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div id="archive" class="tab-content">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 class="fw-bold m-0">Archived <span class="text-primary">Inventory</span></h2>
+                <span class="text-secondary small">Deleted Items: @Model.DeletedProducts.Count()</span>
+            </div>
+
+            <div class="table-responsive">
+                <table class="moto-table">
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Category</th>
+                            <th>Price</th>
+                            <th class="text-end">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model.DeletedProducts)
+                        {
+                            <tr class="moto-row">
+                                <td>
+                                    <div class="d-flex align-items-center gap-3">
+                                        <img src="@(string.IsNullOrEmpty(item.ImageUrl) ? "/img/placeholder-part.jpg" : item.ImageUrl)" class="img-thumb" style="filter: grayscale(100%); opacity: 0.6;">
+                                        <div>
+                                            <div class="fw-bold text-secondary">@item.Name</div>
+                                            <div class="text-secondary small">#MN-@item.Id.ToString("D4")</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td><span class="text-secondary">@item.Category</span></td>
+                                <td class="text-secondary">Rs. @item.Price.ToString("N0")</td>
+                                <td class="text-end">
+                                    <form asp-controller="Parts" asp-action="Restore" asp-route-id="@item.Id" method="post" class="d-inline">
+                                        <button type="submit" class="btn btn-sm btn-outline-success rounded-pill px-3">
+                                            <i class="bi bi-arrow-counterclockwise"></i> Restore
+                                        </button>
+                                    </form>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div id="live-orders" class="tab-content">
+            <h2 class="fw-bold mb-4">Live <span class="text-primary">Order Requests</span></h2>
+            <div class="table-responsive">
+                <table class="moto-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Customer</th>
+                            <th>Amount</th>
+                            <th class="text-end">Verification</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var order in Model.PendingOrders)
+                        {
+                            <tr class="moto-row">
+                                <td class="fw-bold text-primary">#MN-@order.Id.ToString("D4")</td>
+                                <td>@order.FullName</td>
+                                <td>Rs. @order.TotalAmount.ToString("N0")</td>
+                                <td class="text-end">
+                                    <form asp-action="ProcessOrder" method="post" class="d-inline">
+                                        <input type="hidden" name="orderId" value="@order.Id" />
+                                        <button name="accept" value="true" class="btn btn-success btn-sm rounded-pill px-3 me-2">Accept</button>
+                                        <button name="accept" value="false" class="btn btn-danger btn-sm rounded-pill px-3">Reject</button>
+                                    </form>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div id="history" class="tab-content">
+            <h2 class="fw-bold mb-4">Store <span class="text-primary">History</span></h2>
+            <div class="table-responsive">
+                <table class="moto-table">
+                    <thead>
+                        <tr>
+                            <th>Order</th>
+                            <th>Date</th>
+                            <th>Customer</th>
+                            <th>Status</th>
+                            <th class="text-end">Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var history in Model.OrderHistory)
+                        {
+                            <tr class="moto-row">
+                                <td class="fw-bold">#MN-@history.Id.ToString("D4")</td>
+                                <td class="text-secondary small">@history.OrderDate.ToString("dd MMM yyyy")</td>
+                                <td>@history.FullName</td>
+                                <td>
+                                    <span class="status-badge @(history.Status == "Accepted" ? "bg-success-subtle text-success border border-success" : "bg-danger-subtle text-danger border border-danger")">
+                                        @history.Status.ToUpper()
+                                    </span>
+                                </td>
+                                <td class="text-end fw-bold text-white">Rs. @history.TotalAmount.ToString("N0")</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </main>
+</div>
+
+@section Scripts {
+    <script>
+        function showTab(tabId, element) {
+            // Update Active Link
+            $('.menu-item').removeClass('active');
+            $(element).addClass('active');
+
+            // Switch Content
+            $('.tab-content').removeClass('active');
+            $('#' + tabId).addClass('active');
+        }
+    </script>
+}

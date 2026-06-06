@@ -1,0 +1,62 @@
+﻿@model IEnumerable<MotoNexus.Models.ChatMessage>
+@using System.Security.Claims
+
+@{
+    var currentUserId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+}
+
+@if (Model == null || !Model.Any())
+{
+    <div class="text-center py-5" style="font-size: 0.8rem; width: 100%; color: #888888 !important;">
+        No messages here yet.
+    </div>
+}
+else
+{
+    foreach (var msg in Model)
+    {
+        bool isMine = msg.SenderId == currentUserId || (msg.Role == "user" && msg.SenderId == null);
+
+        <div class="d-flex flex-column @(isMine ? "align-items-end" : "align-items-start") mb-3 px-2 msg-row" data-id="@msg.Id" style="width: 100%;">
+            <div class="d-flex align-items-center gap-2 @(isMine ? "flex-row-reverse" : "flex-row")" style="max-width: 92%;">
+
+                <div style="position:relative; padding: 10px 15px; min-width: 60px;
+                    background-color: @(isMine ? "#FF5722" : "#242424") !important;
+                    color: @(isMine ? "#ffffff" : "#f0f0f0") !important;
+                    border-radius: @(isMine ? "14px 14px 0 14px" : "14px 14px 14px 0");
+                    border: @(isMine ? "none" : "1px solid #333");">
+
+                    <span style="word-break: break-word; font-size: 0.82rem; color: @(isMine ? "#ffffff" : "#f0f0f0") !important;">@msg.Content</span>
+                </div>
+
+                <div class="msg-direct-delete-action">
+                    <button class="btn btn-sm p-0 border-0 bg-transparent" type="button" onclick="deleteMessages(@msg.Id)" title="Delete Message" style="box-shadow: none; font-weight: bold; font-size: 0.9rem; color: #dc3545 !important; background: transparent !important; line-height: 1;">
+                        ✕
+                    </button>
+                </div>
+
+            </div>
+
+            <small style="font-size: 0.65rem; color: #b0b0b0 !important; font-weight: 500; margin-top: 3px; @(isMine ? "margin-right: 10px;" : "margin-left: 10px;")">
+                @msg.SentAt.ToString("hh:mm tt")
+            </small>
+        </div>
+    }
+}
+
+<style>
+    .msg-direct-delete-action {
+        opacity: 0;
+        visibility: hidden;
+        transition: all 0.1s ease-in-out;
+    }
+
+    .msg-row:hover .msg-direct-delete-action {
+        opacity: 1 !important;
+        visibility: visible !important;
+    }
+
+    .msg-direct-delete-action button:hover {
+        transform: scale(1.2);
+    }
+</style>

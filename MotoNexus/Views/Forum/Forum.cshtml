@@ -1,0 +1,174 @@
+﻿@model IEnumerable<MotoNexus.Models.ForumPost>
+@using Microsoft.AspNetCore.Identity
+@using MotoNexus.Models
+@inject UserManager<ApplicationUser> UserManager
+
+@{
+    ViewData["Title"] = "Rider Forum";
+}
+
+<style>
+    :root {
+        --primary: #ff4d00;
+        --surface: #1e1e1e;
+        --border: #333333;
+        --input-bg: rgba(255, 255, 255, 0.05);
+        --on-surf: #e1e1e1;
+    }
+
+    /* Create Post Card - Glows ONLY when typing (focus-within) */
+    .create-post-card {
+        background: var(--surface);
+        border: 1px solid var(--border) !important;
+        border-radius: 15px;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+        .create-post-card:focus-within {
+            border-color: var(--primary) !important;
+            box-shadow: 0 0 20px rgba(255, 77, 0, 0.3);
+            transform: translateY(-2px);
+        }
+
+    /* Post Feed Cards - Glow on Hover */
+    .post-feed-card {
+        background: var(--surface);
+        border: 1px solid var(--border) !important;
+        border-radius: 15px;
+        transition: all 0.3s ease;
+        overflow: hidden;
+    }
+
+        .post-feed-card:hover {
+            border-color: var(--primary) !important;
+            box-shadow: 0 0 20px rgba(255, 77, 0, 0.2);
+        }
+
+    /* Custom Inputs */
+    .forum-input {
+        background: var(--input-bg) !important;
+        border: 1px solid var(--border) !important;
+        color: white !important;
+        border-radius: 8px;
+        padding: 12px;
+        transition: border-color 0.3s;
+    }
+
+        .forum-input:focus {
+            border-color: var(--primary) !important;
+            box-shadow: none;
+            outline: none;
+        }
+
+    .hover-danger:hover {
+        color: #ff4444 !important;
+    }
+</style>
+
+<div class="container py-4">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+
+            <div class="card create-post-card mb-4">
+                <div class="card-body p-4">
+                    <form asp-action="CreatePost" method="post" enctype="multipart/form-data">
+                        <input type="text" name="title" required class="form-control forum-input mb-2 fw-bold"
+                               placeholder="Post Title (e.g., Tuning tips for PZ22)">
+
+                        <textarea name="content" required class="form-control forum-input mb-3"
+                                  placeholder="What's on your mind, Rider?" rows="2"></textarea>
+
+                        <div class="d-flex gap-2 align-items-center">
+                            <label class="btn btn-dark btn-sm border-secondary mb-0 px-3 rounded-pill" style="cursor:pointer;">
+                                <i class="bi bi-paperclip me-1"></i> Attach Media
+                                <input type="file" name="files" multiple hidden accept="image/*,video/*,audio/*">
+                            </label>
+                            <span class="text-secondary small">Mix images, videos, or audio</span>
+                            <button type="submit" class="btn btn-primary btn-sm px-4 fw-bold ms-auto rounded-pill">POST</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            @foreach (var post in Model)
+            {
+                <div class="card post-feed-card mb-3">
+                    <div class="card-body p-4">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <div class="d-flex align-items-center">
+                                <a asp-controller="Account" asp-action="UserProfile" asp-route-id="@post.UserId" class="text-decoration-none d-flex align-items-center">
+                                    <div class="rounded-circle me-2 d-flex align-items-center justify-content-center text-white small fw-bold"
+                                         style="width: 36px; height: 36px; background: var(--primary);">
+                                        @(post.User?.FullName?[0].ToString().ToUpper() ?? "R")
+                                    </div>
+                                    <div>
+                                        <span class="fw-bold small d-block" style="color: var(--on-surf);">u/@post.User?.FullName</span>
+                                        <span class="text-secondary" style="font-size: 0.7rem;">@post.PostedAt.ToShortDateString()</span>
+                                    </div>
+                                </a>
+
+                                @if (post.User != null)
+                                {
+                                    if (await UserManager.IsInRoleAsync(post.User, "Admin"))
+                                    {
+                                        <span class="badge bg-danger ms-2" style="font-size: 0.6rem; letter-spacing: 1px;">ADMIN</span>
+                                    }
+                                    else if (await UserManager.IsInRoleAsync(post.User, "Shopkeeper"))
+                                    {
+                                        <span class="badge bg-warning text-dark ms-2" style="font-size: 0.6rem; letter-spacing: 1px;">DEALER</span>
+                                    }
+                                }
+                            </div>
+
+                            @if (post.UserId == UserManager.GetUserId(User) || User.IsInRole("Admin"))
+                            {
+                                <form asp-action="DeletePost" asp-route-id="@post.Id" method="post" onsubmit="return confirm('Delete this post permanently?')">
+                                    <button type="submit" class="btn btn-link text-secondary p-0 hover-danger"><i class="bi bi-trash"></i></button>
+                                </form>
+                            }
+                        </div>
+
+                        <a asp-action="Details" asp-route-id="@post.Id" class="text-decoration-none">
+                            <h5 class="fw-bold mb-2" style="color: var(--primary);">@post.Title</h5>
+                            <p class="mb-3 text-secondary" style="font-size: 0.95rem; line-height: 1.5;">@post.Content</p>
+                        </a>
+
+                        @if (post.MediaAttachments != null && post.MediaAttachments.Any())
+                        {
+                            <div class="row g-2 mb-3">
+                                @foreach (var media in post.MediaAttachments)
+                                {
+                                    <div class="col-12 bg-black rounded-3 text-center overflow-hidden border border-secondary shadow-inner">
+                                        @if (media.Type == MediaType.Image)
+                                        {
+                                            <img src="@media.Url" class="img-fluid" style="max-height: 450px; width: 100%; object-fit: contain;">
+                                        }
+                                        else if (media.Type == MediaType.Video)
+                                        {
+                                            <video src="@media.Url" controls class="w-100" style="max-height: 450px;"></video>
+                                        }
+                                        else if (media.Type == MediaType.Audio)
+                                        {
+                                            <audio src="@media.Url" controls class="w-100 py-2 px-1"></audio>
+                                        }
+                                    </div>
+                                }
+                            </div>
+                        }
+
+                        <div class="d-flex gap-4 pt-2 border-top border-secondary mt-2">
+                            <form asp-action="ToggleLike" asp-route-id="@post.Id" method="post" class="m-0">
+                                <button type="submit" class="btn btn-link text-decoration-none p-0 fw-bold" style="color: var(--primary);">
+                                    <i class="bi bi-arrow-up-circle-fill me-1"></i> @post.Likes
+                                </button>
+                            </form>
+                            <a asp-action="Details" asp-route-id="@post.Id" class="text-decoration-none text-secondary fw-bold">
+                                <i class="bi bi-chat-left-text me-1"></i> @post.Comments.Count Comments
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</div>

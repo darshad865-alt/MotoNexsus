@@ -1,0 +1,191 @@
+﻿@model List<MotoNexus.Models.CartItem>
+
+<style>
+    body {
+        background-color: #0d0d0d;
+        color: #f1f1f1;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    /* Glassmorphism Container */
+    .cart-container {
+        background: rgba(26, 26, 26, 0.8);
+        border: 1px solid #333;
+        border-radius: 20px;
+        padding: 30px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+
+    .moto-header {
+        text-transform: uppercase;
+        font-weight: 800;
+        letter-spacing: 2px;
+        color: #ff4d00;
+        border-left: 5px solid #ff4d00;
+        padding-left: 15px;
+    }
+
+    .cart-item-card {
+        background: #1a1a1a;
+        border: 1px solid #222;
+        border-radius: 15px;
+        transition: all 0.3s ease;
+        margin-bottom: 15px;
+    }
+
+        .cart-item-card:hover {
+            border-color: #ff4d00;
+            transform: translateX(10px);
+            background: #222;
+        }
+
+    .part-img {
+        width: 80px;
+        height: 80px;
+        object-fit: cover;
+        border-radius: 10px;
+        border: 2px solid #333;
+    }
+
+    .price-tag {
+        color: #ff6a00;
+        font-weight: 700;
+        font-size: 1.1rem;
+    }
+
+    /* Editable Qty Input */
+    .qty-edit-input {
+        background: #0d0d0d;
+        border: 1px solid #444;
+        color: #fff;
+        width: 65px;
+        text-align: center;
+        border-radius: 8px;
+        padding: 4px;
+    }
+
+    /* Simple Red Delete Button */
+    .btn-delete-simple {
+        background: transparent;
+        border: 1px solid #444;
+        color: #ff4444;
+        padding: 5px 12px;
+        border-radius: 8px;
+        transition: 0.2s;
+    }
+
+        .btn-delete-simple:hover {
+            background: #ff4444;
+            color: white;
+            border-color: #ff4444;
+        }
+
+    .summary-card {
+        background: linear-gradient(145deg, #1a1a1a, #0d0d0d);
+        border: 2px solid #ff4d00;
+        border-radius: 15px;
+        padding: 25px;
+    }
+
+    .btn-moto-primary {
+        background-color: #ff4d00;
+        color: #0d0d0d;
+        border: none;
+        transition: 0.3s;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+        .btn-moto-primary:hover {
+            background-color: #ff8533;
+            color: #000;
+        }
+</style>
+
+<div class="container mt-5">
+    <div class="cart-container mb-5">
+        <h2 class="mb-5 moto-header">Gear Inventory</h2>
+
+        @if (!Model.Any())
+        {
+            <div class="text-center py-5">
+                <h4 class="text-light">Your cart is empty.</h4>
+                <a asp-controller="Shop" asp-action="Index" class="btn btn-moto-primary btn-lg px-5 mt-3 rounded-pill fw-bold">Shop Parts</a>
+            </div>
+        }
+        else
+        {
+            <div class="row">
+                <div class="col-lg-8">
+                    @foreach (var item in Model)
+                    {
+                        <div class="cart-item-card p-3 d-flex align-items-center justify-content-between" id="row-@item.Id">
+                            <div class="d-flex align-items-center gap-4">
+                                <img src="@item.ImageUrl" class="part-img" alt="@item.ProductName">
+                                <div>
+                                    <h5 class="m-0 fw-bold text-white">@item.ProductName</h5>
+                                    <span class="text-secondary small">Size: @item.SelectedSize</span>
+                                </div>
+                            </div>
+
+                            <div class="d-flex align-items-center gap-4">
+                                <div class="text-center">
+                                    <div class="text-secondary small mb-1">QTY</div>
+                                    <input type="number" class="qty-edit-input" value="@item.Quantity" min="1"
+                                           onchange="updateQty(@item.Id, this.value)" />
+                                </div>
+
+                                <div class="text-end" style="min-width: 100px;">
+                                    <div class="text-secondary small mb-1">Subtotal</div>
+                                    <div class="price-tag">Rs. @item.Total.ToString("N0")</div>
+                                </div>
+
+                                <button class="btn-delete-simple" onclick="removeItem(@item.Id)">
+                                    <i class="fas fa-trash"></i>
+                                </button>
+                            </div>
+                        </div>
+                    }
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="summary-card sticky-top" style="top: 100px;">
+                        <h4 class="text-white mb-4 fw-bold">Build Summary</h4>
+                        <div class="d-flex justify-content-between mb-4">
+                            <h5 class="text-white">Total</h5>
+                            <h3 style="color: #ff6a00; font-weight: 800;">Rs. @Model.Sum(x => x.Total).ToString("N0")</h3>
+                        </div>
+
+                        <a asp-controller="Checkout" asp-action="Index" class="btn btn-moto-primary w-100 py-3 rounded-3 fw-bold mb-3">
+                            PROCEED TO CHECKOUT
+                        </a>
+                        <a asp-controller="Shop" asp-action="Index" class="btn btn-outline-light w-100 py-2 rounded-3 border-secondary text-secondary">
+                            Continue Shopping
+                        </a>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        function updateQty(id, newQty) {
+            if (newQty < 1) return;
+            $.post('/Cart/UpdateQuantity', { cartItemId: id, quantity: newQty }, function (res) {
+                if (res.success) { location.reload(); }
+            });
+        }
+
+        function removeItem(id) {
+            if (confirm("Remove item?")) {
+                $.post('/Cart/RemoveFromCart', { cartItemId: id }, function (res) {
+                    if (res.success) {
+                        $(`#row-${id}`).fadeOut(300, function () { location.reload(); });
+                    }
+                });
+            }
+        }
+    </script>
+}

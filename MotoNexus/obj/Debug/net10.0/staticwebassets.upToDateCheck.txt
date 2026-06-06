@@ -1,0 +1,154 @@
+wwwroot\css\site.css
+wwwroot\favicon.ico
+wwwroot\images\parts\6c797955-38f0-4b73-8d84-67b5c687d2c0.jpg
+wwwroot\images\parts\bea54a2d-0fd7-46e0-9d0c-951f0a7fd078.jpg
+wwwroot\images\parts\c8798a8d-d687-4e5e-b89c-ca7202f22aa5.png
+wwwroot\images\parts\gallery\730e7535-708f-4f7e-a080-b3aa75e83485.png
+wwwroot\images\parts\gallery\7f8a71f2-7b2a-4d31-9f11-43251f10f8ca.jpg
+wwwroot\images\parts\gallery\ed60b44f-21a9-4323-af3a-b2b9e7a2096e.jpg
+wwwroot\img\Products\01345a81-b7b8-4c37-aaad-b21dad0f064a.jpg
+wwwroot\img\Products\0c50ba03-6175-4c5e-bef5-e1ec268349e7.jpg
+wwwroot\img\Products\10e2ba30-5aef-45ed-8762-18eb5d27f59d.jpg
+wwwroot\img\Products\340d9648-0bda-4bbd-afc5-89472bc96436.png
+wwwroot\img\Products\35773a98-c512-4ca0-b3ae-6150145a3530.jpg
+wwwroot\img\Products\47505b1a-9949-424f-8aa0-29428b23ece2.jpg
+wwwroot\img\Products\57c26212-520d-41f3-a373-df9d0048a1af.jpg
+wwwroot\img\Products\5945fe90-0c07-4fb5-bc95-e905048168f9.jpg
+wwwroot\img\Products\6c23f5be-9cc5-4b11-8139-20aef2fb341f.jpg
+wwwroot\img\Products\6e6e15da-5d53-49ac-9346-328942b9fbea.jpg
+wwwroot\img\Products\71002f15-5b63-45fe-988a-1d197d6bddd6.jpg
+wwwroot\img\Products\7e111480-1562-4795-864b-9151e7ff99c6.jpg
+wwwroot\img\Products\82791792-56e7-4464-a2cb-faa7cf8c209f.jpg
+wwwroot\img\Products\8e487c8b-3b94-4fe9-8f48-014e95877a28.jpg
+wwwroot\img\Products\975f067f-27e5-4f70-a930-61d741ce085b.png
+wwwroot\img\Products\9a588bca-a344-4c21-8e47-d9467761e299.jpg
+wwwroot\img\Products\a2032ce9-04b8-4fde-b66f-9bc238793bb5.jpg
+wwwroot\img\Products\af91e361-739e-4290-9eda-2e49c2d31ce0.jpg
+wwwroot\img\Products\c5081cc7-21f2-4f21-b8e7-409555c07ea9.jpg
+wwwroot\img\Products\d383f433-d559-46ae-8404-fdd92a97c17a.jpg
+wwwroot\img\Products\db74a40d-e915-45d1-818f-127a94cdec02.jpg
+wwwroot\img\Products\eb44bc3f-15fd-454a-9763-386b4d957a26.jpg
+wwwroot\img\Products\f25e099f-67b8-41df-8dfe-3aeec56d14d3.jpg
+wwwroot\js\site.js
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+wwwroot\lib\bootstrap\LICENSE
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+wwwroot\lib\jquery-validation\dist\additional-methods.js
+wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+wwwroot\lib\jquery-validation\LICENSE.md
+wwwroot\lib\jquery\dist\jquery.js
+wwwroot\lib\jquery\dist\jquery.min.js
+wwwroot\lib\jquery\dist\jquery.min.map
+wwwroot\lib\jquery\dist\jquery.slim.js
+wwwroot\lib\jquery\dist\jquery.slim.min.js
+wwwroot\lib\jquery\dist\jquery.slim.min.map
+wwwroot\lib\jquery\LICENSE.txt
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\favicon.ico
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\jquery\dist\jquery.slim.min.map
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\jquery\dist\jquery.slim.min.js
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\jquery\dist\jquery.slim.js
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\jquery\dist\jquery.min.map
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\jquery\dist\jquery.min.js
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\jquery\dist\jquery.js
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\jquery-validation\LICENSE.md
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\jquery-validation\dist\jquery.validate.js
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\jquery-validation\dist\additional-methods.js
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\js\bootstrap.js
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap.css
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\js\site.js
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\css\site.css
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\wwwroot\lib\jquery\LICENSE.txt

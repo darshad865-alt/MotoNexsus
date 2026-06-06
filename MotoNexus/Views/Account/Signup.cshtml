@@ -1,0 +1,54 @@
+﻿@{
+    ViewData["Title"] = "Join MotoNexus";
+}
+
+<style>
+    .auth-card {
+        background: var(--surface);
+        border: 1px solid var(--primary) !important;
+        border-radius: 24px;
+        width: 100%;
+        max-width: 420px;
+        box-shadow: 0 0 25px rgba(255, 77, 0, 0.25);
+        padding: 40px;
+    }
+
+    .auth-input {
+        background: var(--bg) !important;
+        border: 1px solid var(--border) !important;
+        color: white !important;
+        border-radius: 12px;
+        padding: 12px;
+    }
+</style>
+
+<div class="d-flex justify-content-center align-items-center" style="min-height: 75vh;">
+    <div class="auth-card">
+        <div class="text-center mb-4">
+            <h2 class="fw-bold" style="color: var(--primary);">Register Rider</h2>
+            <p class="small text-secondary">Create your performance-tuned profile</p>
+        </div>
+
+        <form asp-action="Signup" method="post">
+            <div class="mb-3">
+                <label class="small fw-bold text-secondary mb-1">Full Name</label>
+                <input type="text" name="username" class="form-control auth-input" placeholder="Muhammad Mustafa" required>
+            </div>
+            <div class="mb-3">
+                <label class="small fw-bold text-secondary mb-1">Email Address</label>
+                <input type="email" name="email" class="form-control auth-input" placeholder="mustafa@motonexus.pk" required>
+            </div>
+            <div class="mb-4">
+                <label class="small fw-bold text-secondary mb-1">Secure Password</label>
+                <input type="password" name="password" class="form-control auth-input" placeholder="••••••••" required>
+            </div>
+            <button type="submit" class="btn w-100 fw-bold py-3 text-white shadow" style="background: var(--primary); border-radius: 12px;">
+                CREATE ACCOUNT
+            </button>
+        </form>
+
+        <div class="text-center mt-4">
+            <p class="small text-secondary">Already a member? <a asp-action="Login" class="text-decoration-none fw-bold" style="color: var(--primary);">Log In</a></p>
+        </div>
+    </div>
+</div>

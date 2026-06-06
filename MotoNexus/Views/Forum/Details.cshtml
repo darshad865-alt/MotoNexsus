@@ -1,0 +1,178 @@
+﻿@model MotoNexus.Models.ForumPost
+@using Microsoft.AspNetCore.Identity
+@inject UserManager<ApplicationUser> UserManager
+
+@{
+    ViewData["Title"] = "Thread: " + Model.Title;
+}
+
+<style>
+    :root {
+        --primary: #ff4d00;
+        --surface: #1e1e1e;
+        --border: #333333;
+    }
+
+    /* Main Thread Card Glow & Border */
+    .main-thread-card {
+        background: var(--surface);
+        border: 1px solid var(--primary) !important; /* Constant Orange Border */
+        box-shadow: 0 0 25px rgba(255, 77, 0, 0.2); /* Deep Orange Glow */
+        border-radius: 20px;
+    }
+
+    /* Discussion Card (Subtle) */
+    .discussion-card {
+        background: var(--surface);
+        border: 1px solid var(--border) !important;
+        border-radius: 20px;
+    }
+
+    .comment-reply-box {
+        display: none;
+        margin-top: 10px;
+    }
+
+    .reply-btn {
+        cursor: pointer;
+        font-size: 0.8rem;
+        transition: 0.2s;
+        text-decoration: none;
+        color: #aaa;
+    }
+
+        .reply-btn:hover {
+            color: var(--primary) !important;
+        }
+
+    .comment-node {
+        border-left: 2px solid var(--border);
+        transition: border-color 0.3s;
+        padding-left: 15px;
+    }
+
+        .comment-node:hover {
+            border-color: var(--primary) !important;
+        }
+
+    /* Media Styling */
+    .media-container {
+        border-radius: 15px;
+        overflow: hidden;
+        border: 1px solid var(--border);
+        background: #000;
+    }
+</style>
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-9">
+            @* Return to Forum Feed *@
+            <a asp-action="Forum" class="text-decoration-none fw-bold mb-4 d-inline-block" style="color: var(--primary);">
+                <i class="bi bi-arrow-left me-2"></i> BACK TO FEED
+            </a>
+
+            <div class="card p-4 mb-5 main-thread-card border-0">
+                <div class="d-flex align-items-center mb-3">
+                    <a asp-controller="Account" asp-action="UserProfile" asp-route-id="@Model.UserId" class="text-decoration-none d-flex align-items-center">
+                        <div class="rounded-circle me-3 d-flex align-items-center justify-content-center text-white fw-bold"
+                             style="width: 45px; height: 45px; background-color: var(--primary);">
+                            @(Model.User?.FullName?[0].ToString().ToUpper() ?? "R")
+                        </div>
+                        <div>
+                            <h6 class="m-0 fw-bold" style="color: white;">
+                                u/@(Model.User?.FullName ?? "Rider")
+                                @if (Model.User != null)
+                                {
+                                    if (await UserManager.IsInRoleAsync(Model.User, "Admin"))
+                                    {
+                                        <span class="badge bg-danger ms-1 small" style="font-size: 0.6rem;">ADMIN</span>
+                                    }
+                                    else if (await UserManager.IsInRoleAsync(Model.User, "Shopkeeper"))
+                                    {
+                                        <span class="badge bg-warning text-dark ms-1 small" style="font-size: 0.6rem;">DEALER</span>
+                                    }
+                                }
+                            </h6>
+                            <small class="text-secondary">@Model.PostedAt.ToString("MMM dd, yyyy • hh:mm tt")</small>
+                        </div>
+                    </a>
+                </div>
+
+                <h2 class="fw-bold text-white mb-2" style="letter-spacing: -0.5px;">@Model.Title</h2>
+                <p class="mb-4 fs-5 text-light opacity-75" style="line-height: 1.6;">@Model.Content</p>
+
+                @if (Model.MediaAttachments != null && Model.MediaAttachments.Any())
+                {
+                    <div class="d-flex flex-column gap-3 mb-4">
+                        @foreach (var media in Model.MediaAttachments)
+                        {
+                            <div class="media-container">
+                                @if (media.Type == MotoNexus.Models.MediaType.Image)
+                                {
+                                    <img src="@media.Url" class="img-fluid w-100" style="max-height: 600px; object-fit: contain;">
+                                }
+                                else if (media.Type == MotoNexus.Models.MediaType.Video)
+                                {
+                                    <video src="@media.Url" controls class="w-100"></video>
+                                }
+                                else if (media.Type == MotoNexus.Models.MediaType.Audio)
+                                {
+                                    <audio src="@media.Url" controls class="w-100 p-2"></audio>
+                                }
+                            </div>
+                        }
+                    </div>
+                }
+
+                <div class="d-flex gap-4 border-top border-secondary pt-3 mt-2">
+                    <form asp-action="ToggleLike" asp-route-id="@Model.Id" method="post" class="m-0">
+                        <button type="submit" class="btn btn-link text-decoration-none p-0 fw-bold small" style="color: var(--primary);">
+                            <i class="bi bi-arrow-up-circle-fill me-1"></i> @Model.Likes LIKES
+                        </button>
+                    </form>
+                    <span class="text-secondary fw-bold small">
+                        <i class="bi bi-chat-dots-fill me-1"></i> @Model.Comments.Count COMMENTS
+                    </span>
+                </div>
+            </div>
+
+            <div class="card p-4 shadow-lg border-0 discussion-card">
+                <h5 class="fw-bold mb-4 text-white">
+                    <i class="bi bi-chat-left-text me-2 text-primary"></i>Discussion
+                </h5>
+
+                <form asp-action="AddComment" method="post" class="mb-5">
+                    <input type="hidden" name="postId" value="@Model.Id" />
+                    <textarea name="commentText" required class="form-control mb-3 p-3 text-white border-0"
+                              style="background: #252525; border-radius: 15px; min-height: 100px;"
+                              placeholder="Share your thoughts with the community..."></textarea>
+                    <div class="text-end">
+                        <button type="submit" class="btn btn-primary rounded-pill px-5 fw-bold">POST COMMENT</button>
+                    </div>
+                </form>
+
+                <div class="comment-list">
+                    @if (Model.Comments != null)
+                    {
+                        @foreach (var comment in Model.Comments.Where(c => c.ParentCommentId == null).OrderByDescending(c => c.PostedAt))
+                        {
+                            @await Html.PartialAsync("_CommentPartial", comment)
+                        }
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        function toggleReplyBox(commentId) {
+            const box = document.getElementById('reply-box-' + commentId);
+            if (box) {
+                box.style.display = box.style.display === 'none' ? 'block' : 'none';
+            }
+        }
+    </script>
+}

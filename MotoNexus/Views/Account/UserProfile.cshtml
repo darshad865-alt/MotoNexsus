@@ -1,0 +1,315 @@
+﻿@model MotoNexus.Models.ApplicationUser
+@using Microsoft.AspNetCore.Identity
+@inject UserManager<ApplicationUser> UserManager
+@Html.AntiForgeryToken()
+@{
+    ViewData["Title"] = Model.FullName + "'s Profile";
+    var posts = ViewBag.ForumPosts as List<MotoNexus.Models.ForumPost>;
+    var products = ViewBag.Products as List<MotoNexus.Models.Part>;
+}
+
+<style>
+    :root {
+        --primary: #ff4d00;
+        --surface: #1e1e1e;
+        --border: #333333;
+    }
+
+    .profile-container {
+        display: flex;
+        gap: 20px;
+        min-height: 70vh;
+        margin-top: 20px;
+    }
+
+    .profile-sidebar {
+        background: rgba(30, 30, 30, 0.6);
+        backdrop-filter: blur(15px);
+        -webkit-backdrop-filter: blur(15px);
+        border: 1px solid var(--border);
+        border-radius: 15px;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        width: 280px;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+    }
+
+        .profile-sidebar.collapsed {
+            width: 80px;
+        }
+
+    .sidebar-toggle {
+        background: transparent;
+        border: none;
+        color: var(--primary);
+        padding: 20px;
+        text-align: right;
+        cursor: pointer;
+    }
+
+    .sidebar-menu {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .menu-item {
+        display: flex;
+        align-items: center;
+        padding: 15px 25px;
+        color: #e1e1e1;
+        text-decoration: none;
+        transition: 0.2s;
+        border-left: 3px solid transparent;
+        white-space: nowrap;
+        cursor: pointer;
+    }
+
+        .menu-item i {
+            font-size: 1.2rem;
+            min-width: 35px;
+        }
+
+    .collapsed .menu-item span {
+        opacity: 0;
+        pointer-events: none;
+    }
+
+    .menu-item:hover, .menu-item.active {
+        background: rgba(255, 77, 0, 0.1);
+        color: var(--primary);
+        border-left-color: var(--primary);
+    }
+
+    .profile-content {
+        flex: 1;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 15px;
+        padding: 40px;
+    }
+
+    /* Post Card Styling */
+    .post-card {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 15px;
+        margin-bottom: 15px;
+        transition: transform 0.2s, border-color 0.2s;
+        display: block;
+        text-decoration: none;
+        color: white;
+    }
+
+        .post-card:hover {
+            transform: translateX(5px);
+            border-color: var(--primary);
+            color: white;
+        }
+
+    /* Product Card Styling */
+    .product-card-public {
+        background: #111;
+        border: 1px solid var(--border);
+        transition: 0.3s;
+        border-radius: 12px;
+        overflow: hidden;
+    }
+
+        .product-card-public:hover {
+            border-color: var(--primary);
+            box-shadow: 0 0 15px rgba(255, 77, 0, 0.2);
+        }
+</style>
+
+<div class="profile-container">
+    <aside class="profile-sidebar" id="profileSidebar">
+        <button class="sidebar-toggle" onclick="toggleSidebar()">
+            <i class="bi bi-layout-sidebar-inset" id="toggleIcon"></i>
+        </button>
+
+        <nav class="sidebar-menu">
+            <a onclick="showSection('view')" class="menu-item active" id="menu-view">
+                <i class="bi bi-person-circle"></i><span>User Info</span>
+            </a>
+            <a onclick="showSection('forum')" class="menu-item" id="menu-forum">
+                <i class="bi bi-chat-left-dots"></i><span>Forum Posts</span>
+            </a>
+            @if (products != null && products.Any())
+            {
+                <a onclick="showSection('shop')" class="menu-item" id="menu-shop">
+                    <i class="bi bi-shop"></i><span>Shop Inventory</span>
+                </a>
+            }
+        </nav>
+    </aside>
+
+    <main class="profile-content">
+        <div id="userInfoSection" class="section-container">
+            <div class="text-center mb-5">
+                <i class="bi bi-person-bounding-box" style="font-size: 5rem; color: var(--primary);"></i>
+                <h2 class="fw-bold mt-2">@Model.FullName</h2>
+
+                @{
+                    var displayRole = ViewBag.UserRole?.ToString();
+                    var badgeClass = "bg-dark border border-secondary text-primary";
+
+                    if (displayRole == "Shopkeeper")
+                    {
+                        displayRole = "DEALER";
+                        badgeClass = "bg-warning text-dark fw-bold"; // Optional: Make Dealer badge stand out more
+                    }
+                    else if (displayRole == "Admin")
+                    {
+                        badgeClass = "bg-danger text-white fw-bold";
+                    }
+                }
+                <span class="badge @badgeClass" style="letter-spacing: 1px; padding: 8px 15px;">
+                    @displayRole?.ToUpper()
+                </span>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-md-8 text-center">
+                    <div class="p-4 rounded-4" style="background: rgba(255,255,255,0.03); border: 1px solid var(--border);">
+                        <h6 class="text-primary text-uppercase fw-bold small mb-1">Contact Email</h6>
+                        <h4 class="text-white mb-3">@Model.Email</h4>
+
+                        <hr class="border-secondary opacity-25">
+
+                        <p class="text-secondary small mb-0">
+                            <i class="bi bi-calendar-check me-2"></i>Member of MotoNexus Community
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="forumSection" class="section-container" style="display:none;">
+            <h3 class="text-primary mb-4 fw-bold">Threads by @Model.FullName</h3>
+            @if (posts != null && posts.Any())
+            {
+                @foreach (var post in posts)
+                {
+                    <a href="/Forum/Details/@post.Id" class="post-card">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h5 class="mb-1 fw-bold text-white">@post.Title</h5>
+                            <span class="badge bg-dark text-secondary">@post.PostedAt.ToShortDateString()</span>
+                        </div>
+                        <p class="text-secondary small mb-0 mt-2">Click to view discussion and media...</p>
+                    </a>
+                }
+            }
+            else
+            {
+                <div class="text-center p-5 text-secondary border border-secondary border-dashed rounded">
+                    This user hasn't posted in the forum yet.
+                </div>
+            }
+        </div>
+
+        <div id="shopSection" class="section-container" style="display:none;">
+            <h3 class="text-primary mb-4 fw-bold">Dealer Inventory</h3>
+            <div class="row g-4">
+                @if (products != null)
+                {
+                    @foreach (var item in products)
+                    {
+                        <div class="col-md-4" id="product-card-@item.Id">
+                            <div class="card product-card-public h-100">
+                                <img src="@item.ImageUrl" class="card-img-top p-3" style="height: 180px; object-fit: contain;">
+                                <div class="card-body text-center pt-0">
+                                    <h6 class="text-white fw-bold">@item.Name</h6>
+                                    <p class="text-primary fw-bold mb-3">Rs. @item.Price</p>
+                                    <div class="d-grid gap-2">
+                                        <a href="/Shop/Details/@item.Id" class="btn btn-outline-primary btn-sm w-100 rounded-pill">View Details</a>
+
+                                        @if (User.IsInRole("Admin"))
+                                        {
+                                            <form id="deleteForm-@item.Id">
+                                                <button type="button"
+                                                        onclick="deleteProduct('@item.Id', '@Model.Id')"
+                                                        class="btn btn-outline-danger btn-sm w-100 rounded-pill">
+                                                    <i class="bi bi-trash me-1"></i> Delete Product
+                                                </button>
+                                            </form>
+                                        }
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                    }
+                }
+            </div>
+        </div>
+    </main>
+</div>
+
+@section Scripts {
+    <script>
+        function toggleSidebar() {
+            const sidebar = document.getElementById('profileSidebar');
+            const icon = document.getElementById('toggleIcon');
+            sidebar.classList.toggle('collapsed');
+            icon.classList.toggle('bi-layout-sidebar-inset');
+            icon.classList.toggle('bi-layout-sidebar');
+        }
+
+        function showSection(section) {
+            $('.section-container').hide();
+            $('.menu-item').removeClass('active');
+
+            if (section === 'forum') {
+                $('#forumSection').fadeIn();
+                $('#menu-forum').addClass('active');
+            } else if (section === 'shop') {
+                $('#shopSection').fadeIn();
+                $('#menu-shop').addClass('active');
+            } else {
+                $('#userInfoSection').fadeIn();
+                $('#menu-view').addClass('active');
+            }
+        }
+
+        function deleteProduct(productId) {
+            if (!confirm('Delete this product from MotoNexus?')) return;
+
+            // Grab the token from the page (ensure you have a @Html.AntiForgeryToken() somewhere)
+            const token = document.querySelector('input[name="__RequestVerificationToken"]').value;
+
+            fetch(`/Parts/Delete/${productId}`, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/x-www-form-urlencoded',
+                },
+                body: new URLSearchParams({
+                    'id': productId,
+                    '__RequestVerificationToken': token
+                })
+            })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.success) {
+                        // Find the product element in the UI
+                        const element = document.getElementById(`product-card-${productId}`);
+
+                        if (element) {
+                            // Optional: Add a simple fade-out effect
+                            element.style.transition = "opacity 0.5s ease";
+                            element.style.opacity = "0";
+
+                            // Remove the element from the DOM after the fade
+                            setTimeout(() => {
+                                element.remove();
+                            }, 500);
+                        }
+                    } else {
+                        alert(data.message || 'Error deleting product.');
+                    }
+                })
+                .catch(error => console.error('Error:', error));
+        }
+    </script>
+}

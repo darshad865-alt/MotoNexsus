@@ -1,0 +1,123 @@
+﻿@{
+    ViewData["Title"] = "Terms & Conditions";
+}
+
+<style>
+    :root {
+        --primary: #ff4d00;
+        --surface: #1e1e1e;
+        --border: #333333;
+        --text-muted: #b0b0b0;
+    }
+
+    .terms-container {
+        padding: 60px 20px;
+        max-width: 850px;
+        margin: 0 auto;
+        color: #e1e1e1;
+    }
+
+    .terms-card {
+        background: rgba(30, 30, 30, 0.6);
+        backdrop-filter: blur(10px);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 50px;
+        line-height: 1.7;
+    }
+
+    h1 {
+        font-weight: 800;
+        color: #fff;
+        margin-bottom: 10px;
+        text-transform: uppercase;
+    }
+
+    h4 {
+        color: var(--primary);
+        margin-top: 30px;
+        margin-bottom: 15px;
+        font-weight: 600;
+        border-left: 3px solid var(--primary);
+        padding-left: 15px;
+    }
+
+    .terms-text {
+        color: var(--text-muted);
+        font-size: 0.95rem;
+    }
+
+    .last-updated {
+        font-size: 0.8rem;
+        color: var(--primary);
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 40px;
+        display: block;
+    }
+
+    hr {
+        border-color: var(--border);
+        margin: 40px 0;
+    }
+</style>
+
+<div class="terms-container">
+    <div class="text-center mb-5">
+        <h1>Terms of <span>Service</span></h1>
+        <span class="last-updated">Last Updated: May 2026</span>
+    </div>
+
+    <div class="terms-card">
+        <section>
+            <h4>1. Acceptance of Terms</h4>
+            <p class="terms-text">
+                By accessing and using MotoNexus, you agree to be bound by these Terms and Conditions.
+                If you do not agree with any part of these terms, you must not use our platform for
+                purchasing hardware or participating in community forums.
+            </p>
+        </section>
+
+        <section>
+            <h4>2. User Accounts</h4>
+            <p class="terms-text">
+                Users are responsible for maintaining the confidentiality of their account credentials.
+                Any activity performed under your account is your sole responsibility. MotoNexus
+                reserves the right to terminate accounts that violate our community guidelines.
+            </p>
+        </section>
+
+        <section>
+            <h4>3. Marketplace & Transactions</h4>
+            <ul class="terms-text">
+                <li>MotoNexus acts as a bridge between buyers and verified shopkeepers.</li>
+                <li>Prices for mechanical parts and hardware are subject to change based on market availability.</li>
+                <li>Orders are considered "Accepted" once the dealer confirms stock and logistics.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h4>4. Mechanical Disclaimer</h4>
+            <p class="terms-text">
+                Hardware modifications (e.g., carburetors, engine tuning, thermal mods) should be
+                performed by professionals. MotoNexus is not liable for damages resulting from
+                improper installation of parts purchased through the platform.
+            </p>
+        </section>
+
+        <section>
+            <h4>5. Intellectual Property</h4>
+            <p class="terms-text">
+                The MotoNexus name, logo, and custom UI design are protected. Users may not
+                scrape data or reproduce site elements without explicit written permission.
+            </p>
+        </section>
+
+        <hr>
+
+        <div class="text-center">
+            <p class="small text-secondary">Questions regarding these terms? Contact our administrative team via the forum.</p>
+            <a href="/" class="btn btn-sm btn-outline-secondary mt-3">Return to Home</a>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,16 @@
+﻿@using Microsoft.AspNetCore.Identity
+@inject UserManager<ApplicationUser> UserManager
+@model ApplicationUser
+
+@{
+    var roles = await UserManager.GetRolesAsync(Model);
+}
+
+@if (roles.Contains("Admin"))
+{
+    <span class="badge bg-danger ms-1" style="font-size: 0.7em;">(Admin)</span>
+}
+else if (roles.Contains("Shopkeeper"))
+{
+    <span class="badge bg-warning text-dark ms-1" style="font-size: 0.7em;">(Dealer)</span>
+}

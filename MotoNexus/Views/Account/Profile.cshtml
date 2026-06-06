@@ -1,0 +1,450 @@
+﻿@model MotoNexus.Models.ApplicationUser
+@using Microsoft.AspNetCore.Identity
+@inject UserManager<ApplicationUser> UserManager
+@{
+    ViewData["Title"] = "My Profile";
+}
+
+<style>
+    :root {
+        --primary: #ff4d00;
+        --surface: #1e1e1e;
+        --border: #333333;
+    }
+
+    .profile-container {
+        display: flex;
+        gap: 20px;
+        min-height: 70vh;
+        margin-top: 20px;
+    }
+
+    .profile-sidebar {
+        background: rgba(30, 30, 30, 0.6);
+        backdrop-filter: blur(15px);
+        -webkit-backdrop-filter: blur(15px);
+        border: 1px solid var(--border);
+        border-radius: 15px;
+        transition: all 0.3s ease;
+        width: 280px;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+    }
+
+        .profile-sidebar.collapsed {
+            width: 80px;
+        }
+
+    .sidebar-toggle {
+        background: transparent;
+        border: none;
+        color: var(--primary);
+        padding: 20px;
+        text-align: right;
+        cursor: pointer;
+    }
+
+    .sidebar-menu {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .menu-item {
+        display: flex;
+        align-items: center;
+        padding: 15px 25px;
+        color: #e1e1e1;
+        text-decoration: none;
+        transition: 0.2s;
+        border-left: 3px solid transparent;
+        white-space: nowrap;
+        cursor: pointer;
+    }
+
+        .menu-item i {
+            font-size: 1.2rem;
+            min-width: 35px;
+        }
+
+    .collapsed .menu-item span {
+        opacity: 0;
+        pointer-events: none;
+    }
+
+    .menu-item:hover, .menu-item.active {
+        background: rgba(255, 77, 0, 0.1);
+        color: var(--primary);
+        border-left-color: var(--primary);
+    }
+
+    .profile-content {
+        flex: 1;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 15px;
+        padding: 40px;
+    }
+
+    .info-group {
+        margin-bottom: 20px;
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 10px;
+    }
+
+    .info-label {
+        color: var(--primary);
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        font-weight: bold;
+        display: block;
+    }
+
+    .info-value {
+        font-size: 1.1rem;
+        color: #fff;
+    }
+
+    .edit-input {
+        background: #2a2a2a;
+        border: 1px solid var(--border);
+        color: white;
+        padding: 10px;
+        border-radius: 8px;
+        width: 100%;
+        margin-top: 5px;
+    }
+
+        .edit-input:focus {
+            border-color: var(--primary);
+            outline: none;
+        }
+
+    .security-divider {
+        border-top: 1px solid var(--primary);
+        margin: 30px 0;
+        opacity: 0.3;
+    }
+
+    .post-card {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 15px;
+        margin-bottom: 15px;
+        transition: transform 0.2s, border-color 0.2s;
+        display: block;
+        text-decoration: none;
+        color: white;
+    }
+
+        .post-card:hover {
+            transform: translateX(5px);
+            border-color: var(--primary);
+            color: white;
+        }
+
+    /* Added specific badge styles for order status */
+    .status-badge {
+        padding: 5px 12px;
+        border-radius: 6px;
+        font-size: 0.75rem;
+        font-weight: bold;
+        text-transform: uppercase;
+    }
+</style>
+
+<div class="profile-container">
+    <aside class="profile-sidebar" id="profileSidebar">
+        <button class="sidebar-toggle" onclick="toggleSidebar()">
+            <i class="bi bi-layout-sidebar-inset" id="toggleIcon"></i>
+        </button>
+
+        <nav class="sidebar-menu">
+            <a onclick="showSection('view')" class="menu-item active" id="menu-view">
+                <i class="bi bi-person-circle"></i><span>User Info</span>
+            </a>
+            <a onclick="showSection('orders')" class="menu-item" id="menu-orders">
+                <i class="bi bi-box-seam"></i><span>My Orders</span>
+            </a>
+            <a onclick="showSection('edit')" class="menu-item" id="menu-edit">
+                <i class="bi bi-pencil-square"></i><span>Edit Personal Info</span>
+            </a>
+            <a onclick="showSection('forum')" class="menu-item" id="menu-forum">
+                <i class="bi bi-chat-left-dots"></i><span>Forum Posts</span>
+            </a>
+
+            @if (User.IsInRole("Shopkeeper"))
+            {
+                <div class="border-top border-secondary my-2"></div>
+                <a asp-controller="Shopkeeper" asp-action="Dashboard" class="menu-item text-info">
+                    <i class="bi bi-shop"></i><span>Manage Shop</span>
+                </a>
+            }
+            @if (User.IsInRole("Admin"))
+            {
+                <div class="border-top border-secondary my-2"></div>
+                <a asp-controller="Admin" asp-action="Dashboard" class="menu-item text-warning">
+                    <i class="bi bi-people"></i><span>Manage Users</span>
+                </a>
+            }
+        </nav>
+    </aside>
+
+    <main class="profile-content">
+        <div id="userInfoSection" class="section-container">
+            <div class="text-center mb-4">
+                <i class="bi bi-person-bounding-box" style="font-size: 5rem; color: var(--primary);"></i>
+                <h2 class="fw-bold text-white">@Model.FullName</h2>
+                @if (User.IsInRole("Admin"))
+                {
+                    <span class="badge bg-danger">(Admin)</span>
+                }
+                else if (User.IsInRole("Shopkeeper"))
+                {
+                    <span class="badge bg-warning text-dark">(Dealer)</span>
+                }
+            </div>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="info-group"><span class="info-label">Name</span><span class="info-value">@Model.FullName</span></div>
+                    <div class="info-group"><span class="info-label">Email</span><span class="info-value">@Model.Email</span></div>
+                </div>
+                <div class="col-md-6">
+                    <div class="info-group"><span class="info-label">Phone</span><span class="info-value">@(Model.PhoneNumber ?? "Not Provided")</span></div>
+                    <div class="info-group"><span class="info-label">Address</span><span class="info-value">@(Model.Address ?? "Not Provided")</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="ordersSection" class="section-container" style="display:none;">
+            <h3 class="text-primary mb-4"><i class="bi bi-box-seam me-2"></i>My Orders</h3>
+            <div id="ordersList">
+                <div class="text-center p-5 text-secondary">
+                    <div class="spinner-border text-primary mb-2" role="status"></div>
+                    <p>Fetching your order history...</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="forumSection" class="section-container" style="display:none;">
+            <h3 class="text-primary mb-4"><i class="bi bi-chat-left-dots me-2"></i>My Forum Posts</h3>
+            <div id="forumPostsList">
+                <div class="text-center p-5 text-secondary">
+                    <div class="spinner-border text-primary mb-2" role="status"></div>
+                    <p>Fetching your threads...</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="editInfoSection" class="section-container" style="display:none;">
+            <h3 class="text-primary mb-4">Account Settings</h3>
+            <form id="editProfileForm" class="mb-5">
+                <h5 class="text-white small text-uppercase mb-3" style="letter-spacing: 1px;">General Information</h5>
+                <div class="mb-3">
+                    <label class="info-label">Full Name</label>
+                    <input type="text" id="editFullName" class="edit-input" value="@Model.FullName">
+                </div>
+                <div class="mb-3">
+                    <label class="info-label">Phone Number</label>
+                    <input type="text" id="editPhone" class="edit-input" value="@Model.PhoneNumber">
+                </div>
+                <div class="mb-4">
+                    <label class="info-label">Address</label>
+                    <textarea id="editAddress" class="edit-input" rows="3">@Model.Address</textarea>
+                </div>
+                <button type="button" onclick="saveProfile()" class="btn btn-primary w-100">Update Profile</button>
+            </form>
+
+            <div class="security-divider"></div>
+
+            <div class="security-section">
+                <h5 class="text-white small text-uppercase mb-3" style="letter-spacing: 1px;">Security & Linked Account</h5>
+                <div class="mb-4 p-3 rounded" style="background: rgba(255,255,255,0.03);">
+                    <label class="info-label">Linked Email Address</label>
+                    <div class="d-flex gap-2">
+                        <input type="email" id="editEmail" class="edit-input" value="@Model.Email">
+                        <button type="button" onclick="updateEmail()" class="btn btn-outline-primary mt-1">Update</button>
+                    </div>
+                </div>
+
+                <div class="p-3 rounded" style="background: rgba(255,77,0,0.05); border: 1px solid rgba(255,77,0,0.2);">
+                    <label class="info-label">Current Password</label>
+                    <input type="password" id="oldPassword" class="edit-input mb-3" placeholder="Enter current password">
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="info-label">New Password</label>
+                            <input type="password" id="newPassword" class="edit-input" placeholder="New password">
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="info-label">Confirm New Password</label>
+                            <input type="password" id="confirmPassword" class="edit-input" placeholder="Confirm password">
+                        </div>
+                    </div>
+                    <button type="button" onclick="changePassword()" class="btn btn-warning w-100 text-dark fw-bold mt-2">Change Password</button>
+                </div>
+            </div>
+            <button type="button" onclick="showSection('view')" class="btn btn-outline-secondary w-100 mt-4">Return to Profile</button>
+        </div>
+    </main>
+</div>
+
+@section Scripts {
+    <script>
+        function toggleSidebar() {
+            const sidebar = document.getElementById('profileSidebar');
+            const icon = document.getElementById('toggleIcon');
+            sidebar.classList.toggle('collapsed');
+            icon.classList.toggle('bi-layout-sidebar-inset');
+            icon.classList.toggle('bi-layout-sidebar');
+        }
+
+        function showSection(section) {
+            $('.section-container').hide();
+            $('.menu-item').removeClass('active');
+
+            if (section === 'edit') {
+                $('#editInfoSection').fadeIn();
+                $('#menu-edit').addClass('active');
+            } else if (section === 'forum') {
+                $('#forumSection').fadeIn();
+                $('#menu-forum').addClass('active');
+                loadUserPosts();
+            } else if (section === 'orders') {
+                $('#ordersSection').fadeIn();
+                $('#menu-orders').addClass('active');
+                loadUserOrders();
+            } else {
+                $('#userInfoSection').fadeIn();
+                $('#menu-view').addClass('active');
+            }
+        }
+
+        function loadUserOrders() {
+            $.get('/Account/GetUserOrders', function (orders) {
+                let html = '';
+                if (orders.length === 0) {
+                    html = '<div class="text-center p-5 text-secondary border border-secondary rounded">No orders found. Start building your bike!</div>';
+                } else {
+                    orders.forEach(o => {
+                        let badgeClass = 'bg-secondary';
+                        if (o.status === 'Accepted') badgeClass = 'bg-success';
+                        else if (o.status === 'Rejected') badgeClass = 'bg-danger text-white';
+                        else if (o.status === 'Pending') badgeClass = 'bg-warning text-dark';
+
+                        html += `
+                                    <div class="post-card">
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <div>
+                                                <h5 class="mb-1 text-white fw-bold">Order #${o.id}</h5>
+                                                <span class="text-secondary small"><i class="bi bi-calendar3 me-1"></i> ${o.date}</span>
+                                            </div>
+                                            <div class="text-end">
+                                                <div class="fw-bold text-primary mb-1">Rs. ${o.total.toLocaleString()}</div>
+                                                <span class="status-badge ${badgeClass}">${o.status}</span>
+                                            </div>
+                                        </div>
+                                    </div>`;
+                    });
+                }
+                $('#ordersList').html(html);
+            });
+        }
+
+        function loadUserPosts() {
+            $.get('/Account/GetUserPosts', function (posts) {
+                let html = '';
+                if (posts.length === 0) {
+                    html = '<div class="text-center p-5 text-secondary border border-secondary rounded">You haven\'t posted anything in the forum yet.</div>';
+                } else {
+                    posts.forEach(p => {
+                        html += `
+                                    <a href="/Forum/Details/${p.id}" class="post-card">
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h5 class="mb-1 text-primary fw-bold">${p.title}</h5>
+                                            <span class="badge bg-dark border border-secondary text-secondary">${p.date}</span>
+                                        </div>
+                                        <div class="text-secondary small mt-2">
+                                            <i class="bi bi-hand-thumbs-up me-1"></i> ${p.likes} Likes
+                                        </div>
+                                    </a>`;
+                    });
+                }
+                $('#forumPostsList').html(html);
+            });
+        }
+
+        // Keep all your original functions (saveProfile, updateEmail, changePassword)
+        function saveProfile() {
+            const data = {
+                fullName: $('#editFullName').val(),
+                phoneNumber: $('#editPhone').val(),
+                address: $('#editAddress').val()
+            };
+            $.post('/Account/UpdateProfile', data, function (res) {
+                if (res.success) { alert("MotoNexus Profile Updated!"); location.reload(); }
+                else { alert("Error: " + res.message); }
+            });
+        }
+        $(document).ready(function () {
+            // 1. Check the URL for a "tab" parameter
+            const urlParams = new URLSearchParams(window.location.search);
+            const targetTab = urlParams.get('tab');
+
+            // 2. If the tab is 'orders', trigger the orders section immediately
+            if (targetTab === 'orders') {
+                showSection('orders');
+            } else {
+                // Otherwise, default to the view section as usual
+                showSection('view');
+            }
+        });
+
+        function updateEmail() {
+            const newEmail = $('#editEmail').val();
+            if (!confirm("Changing your email will require you to log in with the new email. Continue?")) return;
+            $.post('/Account/UpdateEmail', { newEmail: newEmail }, function (res) {
+                if (res.success) { alert("Email successfully updated!"); location.reload(); }
+                else { alert("Error: " + res.message); }
+            });
+        }
+
+        function changePassword() {
+            const oldP = $('#oldPassword').val();
+            const newP = $('#newPassword').val();
+            const confP = $('#confirmPassword').val();
+            if (!oldP) { alert("Please enter your current password."); return; }
+            if (newP !== confP) { alert("New passwords do not match!"); return; }
+            $.post('/Account/ChangePassword', { oldPassword: oldP, newPassword: newP }, function (res) {
+                if (res.success) {
+                    alert("Password updated successfully!");
+                    $('#oldPassword, #newPassword, #confirmPassword').val('');
+                    showSection('view');
+                } else { alert("Error: " + res.message); }
+            });
+        }
+
+        function showSection(section) {
+            $('.section-container').hide();
+            $('.menu-item').removeClass('active');
+
+            if (section === 'edit') {
+                $('#editInfoSection').fadeIn();
+                $('#menu-edit').addClass('active');
+            } else if (section === 'forum') {
+                $('#forumSection').fadeIn();
+                $('#menu-forum').addClass('active');
+                loadUserPosts();
+            } else if (section === 'orders') {
+                $('#ordersSection').fadeIn();
+                $('#menu-orders').addClass('active'); // This highlights the sidebar item
+                loadUserOrders();
+            } else {
+                $('#userInfoSection').fadeIn();
+                $('#menu-view').addClass('active');
+            }
+        }
+    </script>
+}

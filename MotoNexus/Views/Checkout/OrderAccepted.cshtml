@@ -1,0 +1,115 @@
+﻿@{
+    ViewData["Title"] = "Order Confirmed";
+}
+
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<style>
+    :root {
+        --moto-orange: #f36100;
+        --moto-bg: #080808;
+        --moto-card-bg: #121212;
+        --moto-border: #222;
+        --moto-success: #28a745;
+    }
+
+    body {
+        background-color: var(--moto-bg);
+        color: #efefef;
+        font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .moto-card {
+        background-color: var(--moto-card-bg);
+        border: 1px solid var(--moto-border);
+        border-radius: 20px;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+        transition: transform 0.3s ease;
+    }
+
+    .moto-btn-order {
+        background: var(--moto-orange);
+        color: #fff;
+        border: none;
+        border-radius: 12px;
+        padding: 15px 35px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        transition: 0.3s;
+        display: inline-block;
+        text-decoration: none;
+    }
+
+        .moto-btn-order:hover {
+            background: #ff731d;
+            color: #fff;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(243, 97, 0, 0.3);
+        }
+
+    .moto-muted {
+        color: #888;
+        font-size: 0.95rem;
+    }
+
+    .fw-800 {
+        font-weight: 800;
+    }
+
+    @@keyframes bounceIn {
+        0% {
+            transform: scale(0.3);
+            opacity: 0;
+        }
+
+        50% {
+            transform: scale(1.05);
+            opacity: 1;
+        }
+
+        70% {
+            transform: scale(0.9);
+        }
+
+        100% {
+            transform: scale(1);
+        }
+    }
+
+    .animate-success {
+        animation: bounceIn 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+</style>
+
+<div class="container d-flex justify-content-center align-items-center" style="min-height: 85vh;">
+    <div class="text-center p-5 moto-card" style="max-width: 550px; border-top: 5px solid var(--moto-success);">
+        <div class="mb-4 animate-success">
+            <i class="fas fa-check-circle text-success" style="font-size: 5.5rem; filter: drop-shadow(0 0 15px rgba(40,167,69,0.4));"></i>
+        </div>
+
+        <h1 class="fw-800 mb-2 text-white">Build Confirmed!</h1>
+        <p class="moto-muted mb-4">
+            Your order <strong>#@ViewBag.OrderId</strong> has been accepted.
+            The shopkeeper is now preparing your parts for the road.
+        </p>
+
+        <div class="p-4 mb-4 rounded-4" style="background: rgba(40,167,69,0.07); border: 1px dashed rgba(40,167,69,0.3);">
+            <div class="row align-items-center">
+                <div class="col-2 text-success">
+                    <i class="fas fa-truck-fast fa-2x"></i>
+                </div>
+                <div class="col-10 text-start">
+                    <span class="small d-block text-success fw-bold text-uppercase">Estimated Arrival</span>
+                    <span class="text-white fw-bold">3 - 5 Business Days</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="d-grid gap-2">
+            <a href="/" class="moto-btn-order">Back to Garage</a>
+            <a href="/Account/Profile?tab=orders" class="btn btn-link text-white-50 text-decoration-none small mt-2"><i class="bi bi-box-seam me-1"></i> View My Orders</a>
+        </div>
+    </div>
+</div>

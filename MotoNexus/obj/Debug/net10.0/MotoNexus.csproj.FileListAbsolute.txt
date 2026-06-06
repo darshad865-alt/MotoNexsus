@@ -1,0 +1,1096 @@
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\appsettings.Development.json
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\appsettings.json
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\MotoNexus.staticwebassets.runtime.json
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\MotoNexus.staticwebassets.endpoints.json
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\MotoNexus.exe
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\MotoNexus.deps.json
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\MotoNexus.runtimeconfig.json
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\MotoNexus.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\MotoNexus.pdb
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Antiforgery.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.Abstractions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.BearerToken.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.Cookies.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.Core.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.OAuth.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authorization.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authorization.Policy.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.Authorization.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.Endpoints.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.Forms.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.Server.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.Web.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Connections.Abstractions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.CookiePolicy.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Cors.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.DataProtection.Abstractions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.DataProtection.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.DataProtection.Extensions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Diagnostics.Abstractions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Diagnostics.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Diagnostics.HealthChecks.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.HostFiltering.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Hosting.Abstractions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Hosting.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Html.Abstractions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Abstractions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Connections.Common.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Connections.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Extensions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Features.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Results.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.HttpLogging.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.HttpOverrides.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.HttpsPolicy.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Identity.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Localization.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Localization.Routing.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Metadata.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Abstractions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.ApiExplorer.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Core.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Cors.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.DataAnnotations.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Formatters.Json.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Formatters.Xml.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Localization.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Razor.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.RazorPages.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.TagHelpers.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.ViewFeatures.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.OutputCaching.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.RateLimiting.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Razor.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Razor.Runtime.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.RequestDecompression.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.ResponseCaching.Abstractions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.ResponseCaching.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.ResponseCompression.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Rewrite.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Routing.Abstractions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Routing.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.HttpSys.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.IIS.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.IISIntegration.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.Kestrel.Core.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.Kestrel.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.NamedPipes.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.Quic.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Session.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.SignalR.Common.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.SignalR.Core.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.SignalR.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.SignalR.Protocols.Json.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.StaticAssets.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.StaticFiles.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.WebSockets.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.WebUtilities.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.CSharp.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Caching.Memory.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.Binder.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.CommandLine.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.Ini.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.Json.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.KeyPerFile.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.UserSecrets.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.Xml.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.DependencyInjection.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Diagnostics.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Diagnostics.HealthChecks.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Features.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.FileProviders.Composite.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.FileProviders.Embedded.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Hosting.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Http.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Identity.Core.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Identity.Stores.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Localization.Abstractions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Localization.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.Configuration.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.Console.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.Debug.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.EventLog.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.EventSource.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.TraceSource.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.ObjectPool.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Options.DataAnnotations.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Options.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Primitives.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Validation.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.WebEncoders.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.JSInterop.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Net.Http.Headers.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.VisualBasic.Core.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.VisualBasic.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Win32.Primitives.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Win32.Registry.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\mscorlib.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\netstandard.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.AppContext.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Buffers.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Collections.Concurrent.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Collections.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Collections.Immutable.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Collections.NonGeneric.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Collections.Specialized.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.ComponentModel.Annotations.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.ComponentModel.DataAnnotations.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.ComponentModel.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.ComponentModel.EventBasedAsync.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.ComponentModel.Primitives.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.ComponentModel.TypeConverter.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Configuration.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Console.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Core.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Data.Common.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Data.DataSetExtensions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Data.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Diagnostics.Contracts.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Diagnostics.Debug.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Diagnostics.DiagnosticSource.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Diagnostics.EventLog.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Diagnostics.FileVersionInfo.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Diagnostics.Process.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Diagnostics.StackTrace.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Diagnostics.TextWriterTraceListener.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Diagnostics.Tools.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Diagnostics.TraceSource.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Diagnostics.Tracing.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Drawing.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Drawing.Primitives.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Dynamic.Runtime.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Formats.Asn1.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Formats.Cbor.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Formats.Tar.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Globalization.Calendars.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Globalization.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Globalization.Extensions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.Compression.Brotli.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.Compression.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.Compression.FileSystem.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.Compression.ZipFile.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.FileSystem.AccessControl.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.FileSystem.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.FileSystem.DriveInfo.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.FileSystem.Primitives.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.FileSystem.Watcher.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.IsolatedStorage.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.MemoryMappedFiles.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.Pipelines.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.Pipes.AccessControl.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.Pipes.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.UnmanagedMemoryStream.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Linq.AsyncEnumerable.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Linq.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Linq.Expressions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Linq.Parallel.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Linq.Queryable.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Memory.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.Http.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.Http.Json.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.HttpListener.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.Mail.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.NameResolution.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.NetworkInformation.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.Ping.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.Primitives.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.Quic.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.Requests.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.Security.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.ServerSentEvents.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.ServicePoint.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.Sockets.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.WebClient.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.WebHeaderCollection.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.WebProxy.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.WebSockets.Client.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.WebSockets.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Numerics.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Numerics.Vectors.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.ObjectModel.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Reflection.DispatchProxy.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Reflection.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Reflection.Emit.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Reflection.Emit.ILGeneration.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Reflection.Emit.Lightweight.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Reflection.Extensions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Reflection.Metadata.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Reflection.Primitives.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Reflection.TypeExtensions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Resources.Reader.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Resources.ResourceManager.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Resources.Writer.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.CompilerServices.Unsafe.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.CompilerServices.VisualC.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.Extensions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.Handles.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.InteropServices.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.InteropServices.JavaScript.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.Intrinsics.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.Loader.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.Numerics.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.Serialization.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.Serialization.Formatters.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.Serialization.Json.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.Serialization.Primitives.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.Serialization.Xml.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Security.AccessControl.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Security.Claims.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Security.Cryptography.Algorithms.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Security.Cryptography.Cng.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Security.Cryptography.Csp.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Security.Cryptography.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Security.Cryptography.Encoding.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Security.Cryptography.OpenSsl.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Security.Cryptography.Primitives.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Security.Cryptography.X509Certificates.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Security.Cryptography.Xml.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Security.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Security.Principal.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Security.Principal.Windows.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Security.SecureString.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.ServiceModel.Web.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.ServiceProcess.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Text.Encoding.CodePages.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Text.Encoding.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Text.Encoding.Extensions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Text.Encodings.Web.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Text.Json.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Text.RegularExpressions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Threading.AccessControl.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Threading.Channels.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Threading.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Threading.Overlapped.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Threading.RateLimiting.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Threading.Tasks.Dataflow.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Threading.Tasks.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Threading.Tasks.Extensions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Threading.Tasks.Parallel.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Threading.Thread.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Threading.ThreadPool.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Threading.Timer.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Transactions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Transactions.Local.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.ValueTuple.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Web.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Web.HttpUtility.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Windows.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Xml.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Xml.Linq.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Xml.ReaderWriter.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Xml.Serialization.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Xml.XDocument.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Xml.XmlDocument.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Xml.XmlSerializer.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Xml.XPath.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Xml.XPath.XDocument.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\WindowsBase.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\AspNetCore.Reporting.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\AspNetCore.ReportingServices.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Azure.Core.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Azure.Identity.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Humanizer.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.AspNetCore.Mvc.Razor.Extensions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.Build.Locator.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.Win32.SystemEvents.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\System.ClientModel.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\System.CodeDom.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\System.Data.SqlClient.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\System.Drawing.Common.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\System.Memory.Data.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\System.Runtime.Caching.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\System.Security.Permissions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\System.ServiceModel.Http.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\System.ServiceModel.Primitives.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\System.ServiceModel.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\System.Windows.Extensions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\win-arm64\native\sni.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\win-x64\native\sni.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\win-x86\native\sni.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\unix\lib\netstandard2.0\System.Private.ServiceModel.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\win\lib\netstandard2.0\System.Private.ServiceModel.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Project Orginal\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\MotoNexus.csproj.AssemblyReference.cache
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\MotoNexus.GeneratedMSBuildEditorConfig.editorconfig
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\MotoNexus.AssemblyInfoInputs.cache
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\MotoNexus.AssemblyInfo.cs
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\MotoNexus.csproj.CoreCompileInputs.cache
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\MotoNexus.MvcApplicationPartsAssemblyInfo.cs
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\MotoNexus.MvcApplicationPartsAssemblyInfo.cache
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\MotoNexus.RazorAssemblyInfo.cache
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\MotoNexus.RazorAssemblyInfo.cs
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\scopedcss\bundle\MotoNexus.styles.css
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\scopedcss\projectbundle\MotoNexus.bundle.scp.css
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\1dhjgqdpmj-{0}-x9n832h2df-x9n832h2df.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\f8lo3y7x27-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\n0d0qieirt-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\cr1ajv8uvs-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\eybbbxvb2q-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\m0uw7x60aq-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\gpdy10cbuy-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\u2qu39pg5o-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\c1fiqq2jp8-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\tsis2cttrh-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\ip7o43ptf4-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\i946q4960e-{0}-ub07r2b239-ub07r2b239.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\plbj6t88ha-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\q7de2i8na5-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\kebqfj3z7a-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\try1afsfbj-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\4e1gvljumw-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\7pip2b4i1o-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\iexa6wjz7u-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\d5xqw6sy2y-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\3g6qfz8bqu-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\tdzei7tviw-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\pzhne2w90k-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\81xho5nnun-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\o1s3xefrca-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\jwo7p2cdmb-{0}-06098lyss8-06098lyss8.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\qm0eccyv2m-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\v3flvt30i9-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\k4q6nza5tz-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\mx2po80xxb-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\7g0g6gvqi3-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\sh3d92po25-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\vsim4n33g6-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\2vfs8ibo4e-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\n4r9q001fq-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\kwi20xsrhp-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\5uvjon6ubz-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\bht2clfqct-{0}-493y06b0oq-493y06b0oq.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\tmr39z51xd-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\1gbhjiketm-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\urc9a5nud8-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\mcgn0qwf2i-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\aqrwk7guwg-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\aoa862t3fa-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\u120e1511x-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\a02dfwtx8o-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\qtzsxiyfq9-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\psqxzwt30h-{0}-47otxtyo56-47otxtyo56.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\5betznoetp-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\mtq0z8rlxf-{0}-356vix0kms-356vix0kms.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\nvoj9zf9cs-{0}-83jwlth58m-83jwlth58m.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\93qus3b64r-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\emexsvjlc8-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\bb4sra8mf9-{0}-ag7o75518u-ag7o75518u.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\1oxll9tvri-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\yr5r0drrjb-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\xwula1ktd8-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\3letqd2ul9-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\r5fo520622-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\2ksxatjfk3-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\2gv6lorl7v-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\mvju3rve5w-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\as5fcljpmx-{0}-s1sxr8rgeq-s1sxr8rgeq.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\i897bq2jvr-{0}-s1sxr8rgeq-s1sxr8rgeq.gz
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\staticwebassets.build.json
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\staticwebassets.development.json
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\swae.build.ex.cache
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\MotoNexus.csproj.Up2Date
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\MotoNexus.dll
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\refint\MotoNexus.dll
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\MotoNexus.pdb
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\MotoNexus.genruntimeconfig.cache
+C:\Project Orginal\MotoNexus\MotoNexus\obj\Debug\net10.0\ref\MotoNexus.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\appsettings.Development.json
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\appsettings.json
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\MotoNexus.staticwebassets.endpoints.json
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\MotoNexus.staticwebassets.runtime.json
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\MotoNexus.exe
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\MotoNexus.deps.json
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\MotoNexus.runtimeconfig.json
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\MotoNexus.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\MotoNexus.pdb
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Antiforgery.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.Abstractions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.BearerToken.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.Cookies.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.Core.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authentication.OAuth.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authorization.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Authorization.Policy.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.Authorization.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.Endpoints.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.Forms.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.Server.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Components.Web.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Connections.Abstractions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.CookiePolicy.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Cors.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.DataProtection.Abstractions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.DataProtection.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.DataProtection.Extensions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Diagnostics.Abstractions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Diagnostics.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Diagnostics.HealthChecks.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.HostFiltering.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Hosting.Abstractions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Hosting.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Html.Abstractions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Abstractions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Connections.Common.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Connections.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Extensions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Features.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Http.Results.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.HttpLogging.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.HttpOverrides.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.HttpsPolicy.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Identity.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Localization.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Localization.Routing.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Metadata.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Abstractions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.ApiExplorer.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Core.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Cors.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.DataAnnotations.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Formatters.Json.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Formatters.Xml.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Localization.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.Razor.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.RazorPages.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.TagHelpers.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Mvc.ViewFeatures.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.OutputCaching.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.RateLimiting.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Razor.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Razor.Runtime.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.RequestDecompression.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.ResponseCaching.Abstractions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.ResponseCaching.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.ResponseCompression.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Rewrite.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Routing.Abstractions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Routing.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.HttpSys.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.IIS.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.IISIntegration.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.Kestrel.Core.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.Kestrel.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.NamedPipes.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.Quic.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.Session.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.SignalR.Common.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.SignalR.Core.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.SignalR.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.SignalR.Protocols.Json.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.StaticAssets.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.StaticFiles.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.WebSockets.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.AspNetCore.WebUtilities.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.CSharp.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Caching.Abstractions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Caching.Memory.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.Binder.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.CommandLine.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.Ini.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.Json.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.KeyPerFile.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.UserSecrets.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Configuration.Xml.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.DependencyInjection.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Diagnostics.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Diagnostics.HealthChecks.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Features.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.FileProviders.Composite.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.FileProviders.Embedded.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.FileProviders.Physical.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Hosting.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Http.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Identity.Core.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Identity.Stores.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Localization.Abstractions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Localization.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.Abstractions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.Configuration.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.Console.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.Debug.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.EventLog.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.EventSource.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Logging.TraceSource.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.ObjectPool.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Options.DataAnnotations.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Options.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Primitives.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.Validation.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Extensions.WebEncoders.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.JSInterop.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Net.Http.Headers.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.VisualBasic.Core.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.VisualBasic.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Win32.Primitives.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\Microsoft.Win32.Registry.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\mscorlib.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\netstandard.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.AppContext.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Buffers.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Collections.Concurrent.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Collections.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Collections.Immutable.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Collections.NonGeneric.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Collections.Specialized.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.ComponentModel.Annotations.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.ComponentModel.DataAnnotations.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.ComponentModel.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.ComponentModel.EventBasedAsync.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.ComponentModel.Primitives.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.ComponentModel.TypeConverter.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Configuration.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Console.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Core.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Data.Common.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Data.DataSetExtensions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Data.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Diagnostics.Contracts.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Diagnostics.Debug.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Diagnostics.DiagnosticSource.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Diagnostics.EventLog.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Diagnostics.FileVersionInfo.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Diagnostics.Process.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Diagnostics.StackTrace.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Diagnostics.TextWriterTraceListener.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Diagnostics.Tools.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Diagnostics.TraceSource.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Diagnostics.Tracing.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Drawing.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Drawing.Primitives.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Dynamic.Runtime.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Formats.Asn1.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Formats.Cbor.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Formats.Tar.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Globalization.Calendars.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Globalization.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Globalization.Extensions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.Compression.Brotli.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.Compression.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.Compression.FileSystem.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.Compression.ZipFile.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.FileSystem.AccessControl.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.FileSystem.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.FileSystem.DriveInfo.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.FileSystem.Primitives.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.FileSystem.Watcher.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.IsolatedStorage.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.MemoryMappedFiles.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.Pipelines.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.Pipes.AccessControl.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.Pipes.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.IO.UnmanagedMemoryStream.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Linq.AsyncEnumerable.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Linq.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Linq.Expressions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Linq.Parallel.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Linq.Queryable.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Memory.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.Http.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.Http.Json.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.HttpListener.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.Mail.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.NameResolution.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.NetworkInformation.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.Ping.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.Primitives.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.Quic.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.Requests.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.Security.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.ServerSentEvents.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.ServicePoint.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.Sockets.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.WebClient.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.WebHeaderCollection.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.WebProxy.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.WebSockets.Client.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Net.WebSockets.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Numerics.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Numerics.Vectors.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.ObjectModel.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Reflection.DispatchProxy.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Reflection.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Reflection.Emit.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Reflection.Emit.ILGeneration.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Reflection.Emit.Lightweight.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Reflection.Extensions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Reflection.Metadata.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Reflection.Primitives.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Reflection.TypeExtensions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Resources.Reader.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Resources.ResourceManager.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Resources.Writer.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.CompilerServices.Unsafe.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.CompilerServices.VisualC.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.Extensions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.Handles.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.InteropServices.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.InteropServices.JavaScript.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.Intrinsics.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.Loader.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.Numerics.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.Serialization.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.Serialization.Formatters.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.Serialization.Json.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.Serialization.Primitives.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Runtime.Serialization.Xml.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Security.AccessControl.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Security.Claims.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Security.Cryptography.Algorithms.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Security.Cryptography.Cng.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Security.Cryptography.Csp.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Security.Cryptography.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Security.Cryptography.Encoding.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Security.Cryptography.OpenSsl.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Security.Cryptography.Primitives.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Security.Cryptography.X509Certificates.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Security.Cryptography.Xml.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Security.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Security.Principal.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Security.Principal.Windows.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Security.SecureString.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.ServiceModel.Web.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.ServiceProcess.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Text.Encoding.CodePages.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Text.Encoding.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Text.Encoding.Extensions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Text.Encodings.Web.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Text.Json.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Text.RegularExpressions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Threading.AccessControl.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Threading.Channels.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Threading.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Threading.Overlapped.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Threading.RateLimiting.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Threading.Tasks.Dataflow.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Threading.Tasks.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Threading.Tasks.Extensions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Threading.Tasks.Parallel.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Threading.Thread.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Threading.ThreadPool.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Threading.Timer.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Transactions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Transactions.Local.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.ValueTuple.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Web.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Web.HttpUtility.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Windows.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Xml.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Xml.Linq.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Xml.ReaderWriter.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Xml.Serialization.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Xml.XDocument.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Xml.XmlDocument.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Xml.XmlSerializer.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Xml.XPath.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\System.Xml.XPath.XDocument.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\refs\WindowsBase.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\AspNetCore.Reporting.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\AspNetCore.ReportingServices.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Azure.Core.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Azure.Identity.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Humanizer.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.AspNetCore.Mvc.Razor.Extensions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.Build.Locator.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.CodeAnalysis.Razor.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Microsoft.Win32.SystemEvents.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Mono.TextTemplating.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\Newtonsoft.Json.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\System.ClientModel.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\System.CodeDom.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\System.Composition.Convention.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\System.Composition.Hosting.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\System.Composition.Runtime.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\System.Composition.TypedParts.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\System.Data.SqlClient.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\System.Drawing.Common.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\System.Memory.Data.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\System.Runtime.Caching.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\System.Security.Permissions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\System.ServiceModel.Http.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\System.ServiceModel.Primitives.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\System.ServiceModel.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\System.Windows.Extensions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\win-arm64\native\sni.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\win-x64\native\sni.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\win-x86\native\sni.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\unix\lib\netstandard2.0\System.Private.ServiceModel.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\win\lib\netstandard2.0\System.Private.ServiceModel.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\bin\Debug\net10.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\MotoNexus.csproj.AssemblyReference.cache
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\MotoNexus.GeneratedMSBuildEditorConfig.editorconfig
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\MotoNexus.AssemblyInfoInputs.cache
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\MotoNexus.AssemblyInfo.cs
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\MotoNexus.csproj.CoreCompileInputs.cache
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\MotoNexus.MvcApplicationPartsAssemblyInfo.cs
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\MotoNexus.MvcApplicationPartsAssemblyInfo.cache
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\MotoNexus.RazorAssemblyInfo.cache
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\MotoNexus.RazorAssemblyInfo.cs
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\scopedcss\bundle\MotoNexus.styles.css
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\scopedcss\projectbundle\MotoNexus.bundle.scp.css
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\1dhjgqdpmj-{0}-x9n832h2df-x9n832h2df.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\f8lo3y7x27-{0}-61n19gt1b8-61n19gt1b8.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\n0d0qieirt-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\cr1ajv8uvs-{0}-bqjiyaj88i-bqjiyaj88i.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\eybbbxvb2q-{0}-c2jlpeoesf-c2jlpeoesf.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\m0uw7x60aq-{0}-erw9l3u2r3-erw9l3u2r3.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\gpdy10cbuy-{0}-aexeepp0ev-aexeepp0ev.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\u2qu39pg5o-{0}-d7shbmvgxk-d7shbmvgxk.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\c1fiqq2jp8-{0}-ausgxo2sd3-ausgxo2sd3.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\tsis2cttrh-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\ip7o43ptf4-{0}-cosvhxvwiu-cosvhxvwiu.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\i946q4960e-{0}-ub07r2b239-ub07r2b239.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\plbj6t88ha-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\q7de2i8na5-{0}-b7pk76d08c-b7pk76d08c.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\kebqfj3z7a-{0}-fsbi9cje9m-fsbi9cje9m.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\try1afsfbj-{0}-rzd6atqjts-rzd6atqjts.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\4e1gvljumw-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\7pip2b4i1o-{0}-dxx9fxp4il-dxx9fxp4il.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\iexa6wjz7u-{0}-jd9uben2k1-jd9uben2k1.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\d5xqw6sy2y-{0}-khv3u5hwcm-khv3u5hwcm.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\3g6qfz8bqu-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\tdzei7tviw-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\pzhne2w90k-{0}-c2oey78nd0-c2oey78nd0.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\81xho5nnun-{0}-tdbxkamptv-tdbxkamptv.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\o1s3xefrca-{0}-j5mq2jizvt-j5mq2jizvt.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\jwo7p2cdmb-{0}-06098lyss8-06098lyss8.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\qm0eccyv2m-{0}-nvvlpmu67g-nvvlpmu67g.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\v3flvt30i9-{0}-s35ty4nyc5-s35ty4nyc5.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\k4q6nza5tz-{0}-pj5nd1wqec-pj5nd1wqec.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\mx2po80xxb-{0}-46ein0sx1k-46ein0sx1k.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\7g0g6gvqi3-{0}-v0zj4ognzu-v0zj4ognzu.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\sh3d92po25-{0}-37tfw0ft22-37tfw0ft22.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\vsim4n33g6-{0}-hrwsygsryq-hrwsygsryq.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\2vfs8ibo4e-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\n4r9q001fq-{0}-ft3s53vfgj-ft3s53vfgj.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\kwi20xsrhp-{0}-6cfz1n2cew-6cfz1n2cew.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\5uvjon6ubz-{0}-6pdc2jztkx-6pdc2jztkx.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\bht2clfqct-{0}-493y06b0oq-493y06b0oq.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\tmr39z51xd-{0}-iovd86k7lj-iovd86k7lj.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\1gbhjiketm-{0}-vr1egmr9el-vr1egmr9el.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\urc9a5nud8-{0}-kbrnm935zg-kbrnm935zg.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\mcgn0qwf2i-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\aqrwk7guwg-{0}-y7v9cxd14o-y7v9cxd14o.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\aoa862t3fa-{0}-notf2xhcfb-notf2xhcfb.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\u120e1511x-{0}-h1s4sie4z3-h1s4sie4z3.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\a02dfwtx8o-{0}-63fj8s7r0e-63fj8s7r0e.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\qtzsxiyfq9-{0}-0j3bgjxly4-0j3bgjxly4.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\psqxzwt30h-{0}-47otxtyo56-47otxtyo56.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\5betznoetp-{0}-4v8eqarkd7-4v8eqarkd7.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\mtq0z8rlxf-{0}-356vix0kms-356vix0kms.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\nvoj9zf9cs-{0}-83jwlth58m-83jwlth58m.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\93qus3b64r-{0}-mrlpezrjn3-mrlpezrjn3.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\emexsvjlc8-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\bb4sra8mf9-{0}-ag7o75518u-ag7o75518u.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\1oxll9tvri-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\yr5r0drrjb-{0}-0i3buxo5is-0i3buxo5is.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\xwula1ktd8-{0}-o1o13a6vjx-o1o13a6vjx.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\3letqd2ul9-{0}-ttgo8qnofa-ttgo8qnofa.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\r5fo520622-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\2ksxatjfk3-{0}-muycvpuwrr-muycvpuwrr.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\2gv6lorl7v-{0}-87fc7y1x7t-87fc7y1x7t.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\mvju3rve5w-{0}-mlv21k5csn-mlv21k5csn.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\as5fcljpmx-{0}-s1sxr8rgeq-s1sxr8rgeq.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\compressed\i897bq2jvr-{0}-s1sxr8rgeq-s1sxr8rgeq.gz
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\staticwebassets.build.json
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\staticwebassets.development.json
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\swae.build.ex.cache
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\MotoNexus.csproj.Up2Date
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\MotoNexus.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\refint\MotoNexus.dll
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\MotoNexus.pdb
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\MotoNexus.genruntimeconfig.cache
+D:\BSCS 4-B\Advanced Programming Lab\MotoNexus\MotoNexus\obj\Debug\net10.0\ref\MotoNexus.dll

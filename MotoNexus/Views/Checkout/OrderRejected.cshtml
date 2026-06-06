@@ -1,0 +1,90 @@
+﻿@{
+    ViewData["Title"] = "Order Declined";
+}
+
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<style>
+    :root {
+        --moto-bg: #080808;
+        --moto-card-bg: #121212;
+        --moto-border: #222;
+        --moto-danger: #dc3545;
+    }
+
+    body {
+        background-color: var(--moto-bg);
+        color: #efefef;
+        font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .moto-card {
+        background-color: var(--moto-card-bg);
+        border: 1px solid var(--moto-border);
+        border-radius: 20px;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+    }
+
+    .moto-btn-dark {
+        background: #252525;
+        color: #fff;
+        border: 1px solid #333;
+        border-radius: 12px;
+        padding: 15px 35px;
+        font-weight: 700;
+        text-transform: uppercase;
+        transition: 0.3s;
+        display: inline-block;
+        text-decoration: none;
+        width: 100%;
+    }
+
+        .moto-btn-dark:hover {
+            background: #333;
+            color: #fff;
+            border-color: #444;
+        }
+
+    .moto-muted {
+        color: #888;
+        line-height: 1.6;
+    }
+
+    .fw-800 {
+        font-weight: 800;
+    }
+
+    .reason-box {
+        background: rgba(220,53,69,0.05);
+        border: 1px dashed rgba(220,53,69,0.3);
+        border-radius: 12px;
+    }
+</style>
+
+<div class="container d-flex justify-content-center align-items-center" style="min-height: 85vh;">
+    <div class="text-center p-5 moto-card" style="max-width: 550px; border-top: 5px solid var(--moto-danger);">
+        <div class="mb-4">
+            <i class="fas fa-circle-exclamation text-danger" style="font-size: 5.5rem; filter: drop-shadow(0 0 15px rgba(220,53,69,0.3));"></i>
+        </div>
+
+        <h1 class="fw-800 mb-2 text-white">Order Declined</h1>
+        <p class="moto-muted mb-4">
+            We're sorry, but the shopkeeper was unable to confirm your build at this time.
+            This usually happens due to parts going out of stock or logistics limitations.
+        </p>
+
+        <div class="reason-box p-4 mb-4 text-start">
+            <h6 class="text-danger fw-bold mb-3 small text-uppercase">What happens next?</h6>
+            <ul class="small moto-muted ps-3 mb-0">
+                <li class="mb-2">Your payment was not processed (Cash on Delivery).</li>
+                <li class="mb-2">You can re-add these parts from your cart.</li>
+                <li>Try selecting a different shopkeeper or part variation.</li>
+            </ul>
+        </div>
+
+        <a href="/Cart" class="moto-btn-dark">
+            <i class="fas fa-arrow-left me-2"></i> Return to Cart
+        </a>
+    </div>
+</div>

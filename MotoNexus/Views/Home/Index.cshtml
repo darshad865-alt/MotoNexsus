@@ -1,0 +1,88 @@
+﻿@model IEnumerable<MotoNexus.Models.Part>
+
+<!-- High-Performance Dark Hero -->
+<section class="app-card mb-5 overflow-hidden p-0 border-0 shadow-lg"
+         style="background: linear-gradient(135deg, #1e1e1e 0%, #0f0f0f 100%); border: 1px solid var(--border) !important;">
+    <div class="row g-0 align-items-center">
+        <div class="col-md-7 p-5">
+            <h1 class="display-4 fw-bold mb-3" style="color: var(--primary);">Engineered for Enthusiasts.</h1>
+            <p class="lead mb-4" style="color: var(--on-surf); opacity: 0.85;">
+                MotoNexus is the central connection point where motorcycles, technical data, and professional tuning tools meet.
+                Whether you are a vendor managing stock or a rider building your dream machine, we unify your journey.
+            </p>
+            <div class="d-flex gap-3">
+                <a asp-controller="Shop" asp-action="Index" class="btn rounded-pill px-5 py-2 fw-bold shadow text-white"
+                   style="background-color: var(--primary); border: none;">Shop Spares</a>
+                <a asp-controller="Forum" asp-action="Forum" class="btn btn-outline-light rounded-pill px-5 py-2 fw-bold">Join Community</a>
+            </div>
+        </div>
+        <div class="col-md-5 d-none d-md-block text-center">
+            <i class="bi bi-gear-wide-connected" style="font-size: 15rem; color: rgba(255, 77, 0, 0.1);"></i>
+        </div>
+    </div>
+</section>
+
+<!-- Featured Spares Header -->
+<div class="d-flex justify-content-between align-items-center mb-4 px-2">
+    <h3 class="fw-bold m-0" style="color: var(--on-surf);">Featured Spares</h3>
+    <a asp-controller="Shop" asp-action="Index" class="text-decoration-none fw-bold" style="color: var(--primary);">
+        View All <i class="bi bi-arrow-right"></i>
+    </a>
+</div>
+
+<div class="row g-4">
+    @foreach (var item in Model.Take(3))
+    {
+        <div class="col-12 col-md-4">
+            <!-- Card with custom glow class and rounded borders -->
+            <div class="app-card product-card-glow h-100 text-center d-flex flex-column justify-content-between overflow-hidden"
+                 style="background: var(--surface); border: 1px solid var(--border); border-radius: 20px;">
+                <div>
+                    <div class="p-3">
+                        <a asp-controller="Shop" asp-action="Details" asp-route-id="@item.Id">
+                            <img src="@item.ImageUrl" class="img-fluid mb-3"
+                                 style="border-radius: 15px; height: 180px; object-fit: cover; width: 100%; border: 1px solid var(--border);">
+                        </a>
+                    </div>
+                    <small class="text-primary fw-bold text-uppercase">@item.Category</small>
+                    <h5 class="fw-bold mt-1" style="color: var(--on-surf);">@item.Name</h5>
+                </div>
+                <div class="p-3">
+                    <h4 class="fw-bold" style="color: var(--primary);">PKR @item.Price.ToString("N0")</h4>
+                    <a asp-controller="Shop" asp-action="Details" asp-route-id="@item.Id"
+                       class="btn rounded-pill w-100 mt-2 py-2 fw-bold text-white shadow-lg"
+                       style="background-color: var(--primary); border: none;">
+                        VIEW DETAILS
+                    </a>
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+<style>
+    /* --- Specific Variable Overrides for Home Page --- */
+    :root {
+        --primary: #ff4d00;
+        --surface: #1a1a1a;
+        --border: #333333;
+    }
+
+    /* --- Button Hover Theme --- */
+    .btn:hover {
+        background-color: #e64500 !important; /* Brighter orange hover for MotoNexus */
+        color: #ffffff !important;
+        transition: background-color 0.3s ease;
+    }
+
+    /* --- Product Card Glow & Rounds --- */
+    .product-card-glow {
+        transition: all 0.3s ease-in-out;
+    }
+
+        .product-card-glow:hover {
+            transform: translateY(-8px) !important;
+            border-color: var(--primary) !important;
+            box-shadow: 0 10px 30px rgba(255, 77, 0, 0.3) !important;
+        }
+</style>
